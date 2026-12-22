@@ -285,6 +285,18 @@ dialog .note{border-top:1px solid #c0d3eb;margin-top:18px;padding-top:16px;color
 }
 
 
+@media (min-width:761px) and (max-width:880px){
+ .riskBtn{font-size:12px;padding:7px 8px;gap:5px}
+}
+@media (max-width:374px){
+ .riskList{gap:4px}
+ .riskBtn{padding:7px 6px;gap:4px;font-size:12px}
+ .riskBtn span{width:9px}
+ .riskTip{padding:12px 13px}
+ .riskTip p{font-size:12.5px;line-height:1.28;margin-top:5px}
+ .riskTip p+p{padding-top:5px}
+}
+
 main{overflow:clip}
 #ambition{padding:clamp(72px,10svh,118px) 0 clamp(28px,5vh,80px);pointer-events:none}
 #ambition.ready{pointer-events:auto}
@@ -1530,28 +1542,28 @@ main{overflow:clip}
 <h2>Мой подход к <em>удвоению рекламной выручки</em></h2>
 <div class="levers">
  <div><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13"/><ellipse cx="16" cy="16" rx="6" ry="13"/><path d="M3 16H29M6 8Q16 12 26 8M6 24Q16 20 26 24"/></svg>
- <div class="riskGroup"><h3>На внешние риски реагируем</h3>
+ <div class="riskGroup"><h3>Внешние риски на 2027 год</h3>
  <div class="riskList" role="group" aria-label="Внешние риски для рекламной выручки"><div class="riskItem">
-  <button type="button" class="riskBtn" aria-controls="risk1" aria-expanded="false" aria-label="Риск 1. Перенос запуска жилых комплексов">Риск 1<span aria-hidden="true"></span></button>
+  <button type="button" class="riskBtn" aria-controls="risk1" aria-expanded="false" aria-label="Ставка ЦБ. Риск 1. Повышение ключевой ставки">Ставка ЦБ<span aria-hidden="true"></span></button>
   <div id="risk1" class="riskTip" role="region" aria-labelledby="riskName1" hidden>
-   <strong id="riskName1">Перенос запуска жилых комплексов</strong>
-   <p>UNIKEY перенёс начало строительства четырёх ЖК на Дальнем Востоке на 2026 год.<br><a href="https://prim.rbc.ru/prim/freenews/6796f4319a7947cc852760ca#:~:text=Unikey%20%D0%BE%D1%82%D0%BB%D0%BE%D0%B6%D0%B8%D0%BB%20%D0%BD%D0%B0%202026%20%D0%B3%D0%BE%D0%B4" target="_blank" rel="noopener noreferrer">РБК Приморье, 2025 <span aria-hidden="true">↗</span></a></p>
-   <p><b>Гипотеза для Циана</b> Кампании к старту продаж могут сдвинуться на следующий квартал.</p>
-   <p><b>Сигнал</b> В плане размещений растёт число переносов.</p><p><b>Что делать</b> Предложить продвижение квартир в уже строящихся ЖК.</p>
+   <strong id="riskName1">Повышение ключевой ставки</strong>
+   <p>18 декабря 2026 года Банк России сохранил ставку на уровне 14% и допустил её повышение.<br><a href="https://www.cbr.ru/press/pr/?file=18122026_133000key.htm" target="_blank" rel="noopener noreferrer">Решение Банка России <span aria-hidden="true">↗</span></a></p>
+   <p><b>Гипотеза для Циана</b> Если рыночная ипотека подорожает, меньше покупателей смогут позволить себе квартиру. Застройщикам будет сложнее окупить рекламу.</p>
+   <p><b>Сигнал</b> Ставки по ипотеке растут, доля заявок, дошедших до сделки, падает.</p><p><b>Что делать</b> Проверить объявления с расчётом платежа и сравнить стоимость целевого обращения.</p>
   </div></div><div class="riskItem">
-  <button type="button" class="riskBtn" aria-controls="risk2" aria-expanded="false" aria-label="Риск 2. Сокращение рекламных бюджетов">Риск 2<span aria-hidden="true"></span></button>
+  <button type="button" class="riskBtn" aria-controls="risk2" aria-expanded="false" aria-label="Спрос. Риск 2. Снижение спроса на новостройки">Спрос<span aria-hidden="true"></span></button>
   <div id="risk2" class="riskTip" role="region" aria-labelledby="riskName2" hidden>
-   <strong id="riskName2">Сокращение рекламных бюджетов</strong>
-   <p>«РКС Девелопмент» сократил бюджет на 30%. При этом расходы на цифровые каналы выросли.<br><a href="https://dvizhenie.ru/media/4242/v-poiske-balansa-reklamnye-strategii-zastrojshikov-v-2025-godu#:~:text=%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82%20%D1%81%D0%BE%D0%BA%D1%80%D0%B0%D1%82%D0%B8%D0%BB%D1%81%D1%8F%20%D0%BD%D0%B0%2030%25" target="_blank" rel="noopener noreferrer">Движение.ру, 2025 <span aria-hidden="true">↗</span></a></p>
-   <p><b>Гипотеза для Циана</b> Часть застройщиков может сократить расходы и на Циане.</p>
-   <p><b>Сигнал</b> Те же клиенты продлевают контракты на меньшую сумму.</p><p><b>Что делать</b> Показать клиентам, какие кампании дают дополнительные обращения.</p>
+   <strong id="riskName2">Снижение спроса на новостройки</strong>
+   <p>В III квартале 2026 года в России продали 6,1 млн м² строящегося жилья. Это примерно на 3,2% меньше, чем годом ранее.<br><a href="https://www.cbr.ru/Collection/Collection/File/64555/2q_3q_2026.pdf#page=54" target="_blank" rel="noopener noreferrer">Банк России, таблица 9 <span aria-hidden="true">↗</span></a></p>
+   <p><b>Гипотеза для Циана</b> Если спрос продолжит снижаться, застройщики могут сократить бюджеты на продление кампаний.</p>
+   <p><b>Сигнал</b> При том же числе показов меньше обращений. Снижается сумма продлений.</p><p><b>Что делать</b> Сравнить спрос по районам и ценам. Перенести часть показов туда, где больше целевых обращений.</p>
   </div></div><div class="riskItem">
-  <button type="button" class="riskBtn" aria-controls="risk3" aria-expanded="false" aria-label="Риск 3. Переход от показов к оплате за обращения">Риск 3<span aria-hidden="true"></span></button>
+  <button type="button" class="riskBtn" aria-controls="risk3" aria-expanded="false" aria-label="Новые ЖК. Риск 3. Меньше новых ЖК на рынке">Новые ЖК<span aria-hidden="true"></span></button>
   <div id="risk3" class="riskTip" role="region" aria-labelledby="riskName3" hidden>
-   <strong id="riskName3">Переход от показов к оплате за обращения</strong>
-   <p>По данным AGM, некоторые застройщики переводят деньги из медийной рекламы в лидогенерацию.<br><a href="https://dvizhenie.ru/media/4242/v-poiske-balansa-reklamnye-strategii-zastrojshikov-v-2025-godu#:~:text=%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%20%D0%B4%D0%B5%D0%BD%D1%8C%D0%B3%D0%B8%20%D0%BD%D0%B0%20%D0%BB%D0%B8%D0%B4%D0%BE%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8E" target="_blank" rel="noopener noreferrer">AGM в Движение.ру, 2025 <span aria-hidden="true">↗</span></a></p>
-   <p><b>Гипотеза для Циана</b> Клиенты могут заменить один формат другим. Сейчас их обычно <a href="https://ir.ciangroup.ru/upload/reports/godovoj-otchet-mkpao-cian-za-2025-god.pdf#page=14" target="_blank" rel="noopener noreferrer">покупают вместе (Циан, с. 14) <span aria-hidden="true">↗</span></a>.</p>
-   <p><b>Сигнал</b> Те же клиенты тратят меньше на показы и больше на обращения.</p><p><b>Что делать</b> Измерить, сколько обращений добавляет медийная реклама.</p>
+   <strong id="riskName3">Меньше новых ЖК на рынке</strong>
+   <p>III квартал 2026 года, Россия. Площадь жилья по новым разрешениям — 9,2 млн м² (−19% год к году). В продажу вышло 8,2 млн м² (≈ −5,7%).<br><a href="https://www.irn.ru/news/160902-developerskaya-aktivnost-zamedlyaetsya.html" target="_blank" rel="noopener noreferrer">ДОМ.РФ / IRN <span aria-hidden="true">↗</span></a> · <a href="https://www.cbr.ru/Collection/Collection/File/64555/2q_3q_2026.pdf#page=54" target="_blank" rel="noopener noreferrer">ЦБ, табл. 9 <span aria-hidden="true">↗</span></a></p>
+   <p><b>Гипотеза для Циана</b> Меньше новых ЖК может означать меньше заказов на рекламу к старту продаж.</p>
+   <p><b>Сигнал</b> Сокращается число ЖК с первой рекламной кампанией.</p><p><b>Что делать</b> Продвигать непроданные квартиры в строящихся ЖК.</p>
   </div></div></div></div></div>
  <div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 7H11M17 7H27M5 16H19M25 16H27M5 25H8M14 25H27"/><circle cx="14" cy="7" r="3"/><circle cx="22" cy="16" r="3"/><circle cx="11" cy="25" r="3"/></svg>
  <div><h3>Продуктом управляем сами</h3><p>Проверяем, где новые форматы и дополнительный охват могут привлечь больше денег от рекламодателей.</p></div></div>
@@ -1603,7 +1615,7 @@ main{overflow:clip}
 <h4>Амбициозный · цель за 24 месяца</h4>
 <p>Два года — пример для обратного расчёта. Нужен ежегодный рост на 41,4% (√2 − 1), на 7,7 п. п. выше базового. При той же рыночной ситуации зелёная область показывает, сколько должны добавить инициативы сверх базы. Из продаж новых мест вычитаю бюджеты, перенесённые с других размещений Циана.</p>
 <h4>Стресс · около 37 месяцев</h4>
-<p>При том же плане допускаю один слабый год с ростом на 8%, как в 2022-м, затем восстановление до +33,7% в год. До удвоения получится 37,4 месяца. Фиолетовая область показывает выручку под риском. Повторно потерю одного бюджета по разным причинам не учитываю.</p>
+<p>При том же плане допускаю один слабый год с ростом на 8%, как в 2022-м, затем восстановление до +33,7% в год. До удвоения получится 37,4 месяца. Фиолетовая область показывает выручку под риском. Ставка, спрос и новые запуски связаны. Если один клиент сократил бюджет сразу по нескольким причинам, потери учитываю один раз. Восемь процентов — исторический ориентир для стресс-сценария. Вклад каждого риска отдельно не оценён.</p>
 <p class="note">Заливка сравнивает выручку на одинаковые даты в первые два года. Сроки считаю по сложному росту. Для постоянного темпа срок в месяцах равен 12 × ln(2) / ln(1 + темп). Для стресса — 12 + 12 × ln(2 / 1,08) / ln(1 970 / 1 473).</p>
 </dialog>
 <section id="ambition" aria-labelledby="gapQuestion">
@@ -2548,7 +2560,8 @@ const auditSteps=[
  ['.auditKpis',.41,.74],['.auditTable',.45,.76],['#auditInfo',.51,.78],['.auditTalk>div:first-child',.46,.75],['.auditTalk>div:nth-child(2)',.51,.82],['.auditTalk>div:nth-child(3)',.56,.88],['.auditLast',.64,.94]
 ].map(([sel,s,e])=>[auditPanel.querySelector(sel),s,e]);
 const titleTint=(to,q)=>'rgb('+[87,228,206].map((c,i)=>Math.round(between(c,to[i],q))).join(',')+')';
-function leadIntoMedia(t,ideas,still){
+let phoneMediaPose=null;
+function leadIntoMedia(t,ideas,still,stableHeight=0){
  const moving=!still&&t>0&&t<1,fade=still?0:phase(t,.035,.49),bye=still?0:phase(ideas,.08,.85);
  bridgePanel.style.opacity=1-fade;
  mediaLink.style.opacity=moving?'0':'';
@@ -2560,23 +2573,33 @@ function leadIntoMedia(t,ideas,still){
   ?'translate3d(0,'+(scrollY-auditSlide.offsetTop)+'px,0)'
   :bye?'translate3d(0,'+bye*innerHeight*.075+'px,0) scale('+(1+.04*bye)+')':'none';
  if(!moving){
+  phoneMediaPose=null;
   if(flyingTitle.style.transform){
    flyingTitle.style.transform='';flyingTitle.style.color='';accent.style.color='';
    for(const [el] of auditSteps){el.style.opacity='';el.style.transform=''}
   }
   return;
  }
- const source=mediaLink.getBoundingClientRect(),target=dock.getBoundingClientRect();
- const startScale=parseFloat(getComputedStyle(mediaLink).fontSize)/parseFloat(getComputedStyle(dock).fontSize);
- // Recover the source coordinates at the beginning of the transition.
- const fromY=source.top+source.height/2+scrollY-(auditSlide.offsetTop-innerHeight);
+ // Capture the anchor at the start of a phone transition, before its lift.
+ // Otherwise the last transform feeds into the next frame and the heading shakes.
+ let pose=stableHeight&&phoneMediaPose;
+ if(!pose){
+  if(stableHeight)bridgePanel.style.transform='';
+  const source=mediaLink.getBoundingClientRect(),target=dock.getBoundingClientRect();
+  const startScale=parseFloat(getComputedStyle(mediaLink).fontSize)/parseFloat(getComputedStyle(dock).fontSize);
+  const fromY=source.top+source.height/2+scrollY-(auditSlide.offsetTop-(stableHeight||innerHeight));
+  pose={source,target,startScale,fromY,atY:scrollY};
+  if(stableHeight)phoneMediaPose=pose;
+ }
+ const {source,target,startScale,fromY}=pose;
+ const sourceTop=source.top+(pose.atY-scrollY);
  const z=clip(t/.84),trip=1-(1-z)**2*(1+.92*z),grow=phase(t,0,.81);
  const y=(fromY-target.top-target.height/2)*(1-trip),x=(source.left-target.left)*(1-trip);
  const k=between(startScale,1,grow),tint=phase(t,.43,.83);
  // On taller screens the title can catch up to the preceding paragraph.
  // Move that paragraph clear of its top edge, keeping the anchor in sync.
  const titleTop=target.top+y+target.height*(1-k)/2;
- const lift=Math.max(0,source.top-titleTop)+phase(t,0,.4)*18;
+ const lift=Math.max(0,sourceTop-titleTop)+phase(t,0,.4)*18;
  bridgePanel.style.transform='translate3d(0,'+(-lift)+'px,0)';
  flyingTitle.style.transform='translate3d('+x+'px,'+y+'px,0) scale('+k+')';
  flyingTitle.style.color=titleTint([246,251,255],tint);
@@ -2810,7 +2833,7 @@ const termSpace=projectPanel.querySelector('.spTerm'),projectWord=termSpace.firs
 const previewFrames=proposals.map(p=>p.querySelector('.adFrame'));
 let lastSpace=null,inFlight=false;
 const invalidateSpace=()=>lastSpace=null;
-addEventListener('resize',invalidateSpace);
+addEventListener('resize',()=>{if(!phoneLayout.matches)invalidateSpace()});
 document.fonts.ready.then(invalidateSpace);
 function captureSpace(lift){
  // showMedia has restored the previews' untransformed layout on this frame.
@@ -2835,9 +2858,9 @@ function endMontage(still,done){
  projectPanel.style.opacity=still||done?'1':'0';
  if(done&&!still)mediaPanel.style.opacity='0';
 }
-function showSpecial(amount,still){
+function showSpecial(amount,still,stableHeight=0){
  if(still||amount<=0||amount>=1){endMontage(still,amount>=1);return}
- const t=amount,h=innerHeight,w=innerWidth,lift=h*t,offset=lift-h;
+ const t=amount,h=stableHeight||innerHeight,w=innerWidth,lift=h*t,offset=lift-h;
  const mobile=w<=700;
  if(!lastSpace)lastSpace=captureSpace(lift);
  const pose=lastSpace;
@@ -2852,7 +2875,7 @@ function showSpecial(amount,still){
  // No clock or inertia. Every pose is a pure function of scroll position.
  const leave=phase(t,.005,.185),fan=phase(t,.04,.405),fold=phase(t,.465,.692);
  const reveal=phase(t,.222,.43),takeOff=phase(t,.511,.807);
- const fadeOut=phase(t,.49,.665),landing=phase(t,.662,.86);
+ const fadeOut=phase(t,.49,.665),landing=stableHeight?phase(t,.795,.925):phase(t,.662,.86);
  const centerX=w/2,centerY=h*(.35-.055*fold);
  const cardW=Math.min(w*(mobile?.444:.205),h*.35,354);
  const spread=Math.min(w*(mobile?.11:.087),h*.15,156)*(1-fold);
@@ -2890,7 +2913,7 @@ function showSpecial(amount,still){
  projectWord.style.color=titleTint([119,190,255],phase(t,.596,.825));
  projectWord.style.setProperty('--startWord',1-phase(t,.686,.732));
  spReveals.forEach((element,index)=>{
-  const start=.665+index*.035,fade=phase(t,start,start+.175);
+  const start=stableHeight?.788+index*.017:.665+index*.035,fade=phase(t,start,start+(stableHeight?.129:.175));
   element.style.opacity=fade; element.style.transform='translate3d(0,'+(1-fade)*19+'px,0)';
  });
 }
@@ -2906,7 +2929,7 @@ const auNodes=Array.from({length:62},(_,i)=>{
 });
 let auPose=null,auActive=false;
 function clearAuPose(){auPose=null}
-document.fonts.ready.then(clearAuPose);addEventListener('resize',clearAuPose);
+document.fonts.ready.then(clearAuPose);addEventListener('resize',()=>{if(!phoneLayout.matches)clearAuPose()});
 function auRender(y,still){
  let logo=0;
  for(let i=0;i<auDeck.length;i++){
@@ -2920,11 +2943,11 @@ function auRender(y,still){
  }
  return logo;
 }
-function auEntry(t,still){
+function auEntry(t,still,stableHeight=0){
  const prev=projectAudit.firstElementChild;
  if(still||t===0||t===1){
   if(auActive){
-   auActive=false;clearAuPose();
+   auActive=false;clearAuPose();auPanel.style.transform='';
    for(const el of [prev,auMark,auAtlas,...auRest]){el.style.opacity='';el.style.transform='';el.style.color=''}
    get('auPeople').removeAttribute('transform');auPanel.style.pointerEvents='';
   }
@@ -2932,21 +2955,26 @@ function auEntry(t,still){
   return;
  }
  if(!auPose){
+  auPanel.style.transform='';
   const area=auBody.getBoundingClientRect(),box=auIntro.getBoundingClientRect(),tit=get('auTitle').getBoundingClientRect();
   auPose={x:area.x+area.width/2,y:area.y+area.height/2-box.y,tw:auMark.offsetWidth,tx:tit.x+auMark.offsetWidth/2,ty:tit.y+auMark.offsetHeight/2-box.y,h:area.height};
  }
- const a=auPose,H=innerHeight,W=innerWidth,back=(t-1)*H,move=phase(t,.41,.81),free=1-move,appear=phase(t,.095,.34);
- auActive=true;prev.style.opacity=1-phase(t,.015,.29);
+ const a=auPose,H=stableHeight||innerHeight,W=innerWidth,back=(t-1)*H,move=phase(t,.41,.81),free=1-move,appear=phase(t,.095,.34);
+ // In a narrow layout the section heading is above the illustration. Keep
+ // that order while the artwork settles, then reveal all the copy in place.
+ const phone=stableHeight>0,shift=phone?0:back;
+ if(phone)auPanel.style.transform='translate3d(0,'+back+'px,0)';
+ auActive=true;prev.style.opacity=1-phase(t,.015,phone?.235:.29);
  auPanel.style.opacity='1';auPanel.style.pointerEvents=t<.72?'none':'';
  const factor=between(Math.min(H*.43/Math.max(1,a.h),1.25)*(.5+appear*.5),1,move);
- auAtlas.style.transform='translate3d('+((W/2-a.x)*free)+'px,'+((H*.39-a.y)*free+back)+'px,0) scale('+factor+')';
+ auAtlas.style.transform='translate3d('+((W/2-a.x)*free)+'px,'+((H*(phone?.559:.39)-a.y)*free+shift)+'px,0) scale('+factor+')';
  auAtlas.style.opacity=appear;
  const spread=.4+.6*phase(t,.08,.51);
  get('auPeople').setAttribute('transform','translate(240 169) rotate('+((1-move)*t*64)+') scale('+spread+') translate(-240 -169)');
- auMark.style.transform='translate3d('+((W/2-a.tx)*free)+'px,'+((H*.69-a.ty)*free+back)+'px,0) scale('+between(Math.min(W*.78, H*.86,835)/Math.max(1,a.tw),1,move)+')';
- auMark.style.opacity=phase(t,.17,.36);
+ auMark.style.transform='translate3d('+((W/2-a.tx)*free)+'px,'+((H*(phone?.219:.69)-a.ty)*free+shift)+'px,0) scale('+between(Math.min(W*.78, H*.86,835)/Math.max(1,a.tw),1,move)+')';
+ auMark.style.opacity=phase(t,phone?.226:.17,.36);
  auMark.style.color=titleTint([246,251,255],phase(t,.46,.82));
- auRest.forEach((el,i)=>{const u=phase(t,.67+i*.021,.846+i*.021);el.style.opacity=u;el.style.transform='translateY('+((1-u)*12)+'px)'});
+ auRest.forEach((el,i)=>{const u=phone?phase(t,.76+i*.014,.887+i*.014):phase(t,.67+i*.021,.846+i*.021);el.style.opacity=u;el.style.transform='translateY('+((1-u)*12)+'px)'});
 }
 function auChoice(selector,handler){
  const buttons=[...document.querySelectorAll('button['+selector+']')];
@@ -2998,9 +3026,34 @@ auInputs.forEach(el=>el.addEventListener('input',calcAu));get('auClear').onclick
 
 // On phones the browser toolbar can change innerHeight while the page is moving.
 // Use the first section (100svh) as the distance unit. Let native scrolling move
-// the copy and only animate the chart layers, once per frame, while in range.
+// the copy. Only the charts and three section transitions follow the scroll.
 const phoneLayout=matchMedia('(max-width:760px), (pointer:coarse) and (orientation:landscape) and (max-width:1024px)');
 let mobileReady=false,starSize='',lastPhoneFrame={};
+// The three interludes share the desktop artwork. Activate just one at a time
+// and restore its normal page layout on exit, even for jumps and reverse scroll.
+let phoneScene=null;
+function resetPhoneScene(){
+ if(phoneScene===auditSlide){
+  bridgePanel.style.transform='';
+  leadIntoMedia(1,0,true);
+ }else if(phoneScene===storyProject){
+  endMontage(true,true);
+  mediaPanel.style.opacity='1';
+  for(const card of proposals)card.style.transform='';
+ }else if(phoneScene===auIntro)auEntry(1,true);
+ phoneScene=null;
+}
+function phoneTransition(y,height,still){
+ let next=null,amount=0;
+ if(!still)for(const scene of [auditSlide,storyProject,auIntro]){
+  const distance=scene.offsetTop-y;
+  if(distance>0&&distance<height){next=scene;amount=1-distance/height;break}
+ }
+ if(next!==phoneScene){resetPhoneScene();phoneScene=next}
+ if(next===auditSlide)leadIntoMedia(amount,0,false,height);
+ if(next===storyProject)showSpecial(amount,false,height);
+ if(next===auIntro)auEntry(amount,false,height);
+}
 function renderPhone(){
  const y=Math.max(0,scrollY),offsets=panels.map(el=>el.offsetTop);
  const height=Math.max(1,offsets[1]),still=reduce.matches;
@@ -3033,6 +3086,7 @@ function renderPhone(){
   gapArt.style.opacity=gapProgress;
   gapArt.style.clipPath=gapProgress===1?'':'inset(-5% '+(100-101*gapProgress)+'% -5% -200%)';
  }
+ phoneTransition(y,height,still);
  const delta=y-offsets[idx];
  mark.style.opacity=delta<0?phase(enter(idx),.78,1):1-clip(delta/56);
 }
@@ -3043,15 +3097,16 @@ function stars(){
  starSize=size;
  const skyHeight=phone?get('dust').clientHeight:innerHeight;
  const ratio=Math.min(2,devicePixelRatio);get('dust').width=innerWidth*ratio;get('dust').height=skyHeight*ratio;ctx.scale(ratio,ratio);
- for(let i=0;i<innerWidth*skyHeight/4100;i++){let size=Math.random()**5*2+.45;ctx.fillStyle='rgba(171,209,255,'+(.085+Math.random()*.38)+')';ctx.fillRect(Math.random()*innerWidth,Math.random()*innerHeight,size*(i%13?1:2.5),size)}
+ for(let i=0;i<innerWidth*skyHeight/4100;i++){let size=Math.random()**5*2+.45;ctx.fillStyle='rgba(171,209,255,'+(.085+Math.random()*.38)+')';ctx.fillRect(Math.random()*innerWidth,Math.random()*skyHeight,size*(i%13?1:2.5),size)}
 }
 const h=document.querySelector('h1'),cue=document.querySelector('.scroll'),panel=document.querySelector('.panel'),mark=document.querySelector('.mark'),far=document.querySelector('.l1'),near=document.querySelector('.l2');
 function render(){
  waiting=false;
  const phone=phoneLayout.matches;
  if(phone&&mobileReady){renderPhone();return}
- if(!phone&&mobileReady){mobileReady=false;gapArt.style.clipPath=''}
- // Resolve existing animations to their final geometry once on mobile.
+ if(phoneScene)resetPhoneScene();
+ if(!phone&&mobileReady){mobileReady=false;gapArt.style.clipPath=''} 
+ // Prepare the resting layout on initial load and after real layout changes.
  const y=scrollY,H=panels[1].offsetTop,t=clip(y/H),still=reduce.matches||phone;
  const H2=panels[2].offsetTop,entry=clip(1-(H2-y)/innerHeight);
  const H3=ambition.offsetTop,progress=clip(1-(H3-y)/innerHeight);
