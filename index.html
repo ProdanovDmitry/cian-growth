@@ -174,6 +174,14 @@ em{font-style:normal;color:var(--blue)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 
 
+@media (max-width:760px), (pointer:coarse) and (orientation:landscape) and (max-width:1024px){
+ #space,.mesh,#dust,#skyline{height:100lvh}
+ #opening h1{animation:none}
+ #opening h1,#opening .scroll,#past .panel,#scenarios .stage,#gapQuestion{transform:none!important}
+ #gapQuestion{will-change:auto}
+ .mesh,#dust,.horizon{transform:none!important}
+}
+
 #scenarios{padding:clamp(72px,10svh,118px) 0 clamp(28px,5vh,80px)}
 .stage{--rule:1px solid #86baf447;--detail:clamp(15px,1.14vw,20px)}
 .stage h2{font-size:clamp(36px,3.54vw,64px);text-wrap:balance}
@@ -2988,14 +2996,63 @@ function calcAu(){
 }
 auInputs.forEach(el=>el.addEventListener('input',calcAu));get('auClear').onclick=()=>{auInputs.forEach(el=>el.value='');calcAu()};
 
+// On phones the browser toolbar can change innerHeight while the page is moving.
+// Use the first section (100svh) as the distance unit. Let native scrolling move
+// the copy and only animate the chart layers, once per frame, while in range.
+const phoneLayout=matchMedia('(max-width:760px), (pointer:coarse) and (orientation:landscape) and (max-width:1024px)');
+let mobileReady=false,starSize='',lastPhoneFrame={};
+function renderPhone(){
+ const y=Math.max(0,scrollY),offsets=panels.map(el=>el.offsetTop);
+ const height=Math.max(1,offsets[1]),still=reduce.matches;
+ const enter=i=>clip(1+(y-offsets[i])/height);
+ let idx=0;
+ while(idx+1<offsets.length&&enter(idx+1)>.5)idx++;
+ current=idx;
+ const intro=clip(y/height),shown=still?1:phase(intro,.30,.79);
+ const fanProgress=still?1:phase(enter(2),.36,.87);
+ const gapProgress=still?1:phase(enter(3),.08,.64);
+ const last=lastPhoneFrame;
+ if(last.intro!==intro){
+  last.intro=intro;
+  get('space').style.setProperty('--sky',1-intro);
+  get('skyline').style.opacity=1-clip(intro*1.6);
+ }
+ if(last.shown!==shown){
+  last.shown=shown;
+  get('wipe').setAttribute('width',100+1010*shown);
+  rows.forEach((row,i)=>row.style.setProperty('--show',clip((shown-i*.125)/.375)));
+ }
+ if(last.fan!==fanProgress){
+  last.fan=fanProgress;
+  const edge=68+598*fanProgress;
+  get('fanWidth').setAttribute('width',edge);
+  finishes.forEach(node=>node.style.opacity=clip((edge-Number(node.dataset.at))/22));
+ }
+ if(last.gap!==gapProgress){
+  last.gap=gapProgress;
+  gapArt.style.opacity=gapProgress;
+  gapArt.style.clipPath=gapProgress===1?'':'inset(-5% '+(100-101*gapProgress)+'% -5% -200%)';
+ }
+ const delta=y-offsets[idx];
+ mark.style.opacity=delta<0?phase(enter(idx),.78,1):1-clip(delta/56);
+}
 function stars(){
- const ratio=Math.min(2,devicePixelRatio);get('dust').width=innerWidth*ratio;get('dust').height=innerHeight*ratio;ctx.scale(ratio,ratio);
- for(let i=0;i<innerWidth*innerHeight/4100;i++){let size=Math.random()**5*2+.45;ctx.fillStyle='rgba(171,209,255,'+(.085+Math.random()*.38)+')';ctx.fillRect(Math.random()*innerWidth,Math.random()*innerHeight,size*(i%13?1:2.5),size)}
+ const phone=phoneLayout.matches;
+ const size=phone?[innerWidth,matchMedia('(orientation:landscape)').matches,devicePixelRatio].join('/'):'';
+ if(phone&&starSize===size)return;
+ starSize=size;
+ const skyHeight=phone?get('dust').clientHeight:innerHeight;
+ const ratio=Math.min(2,devicePixelRatio);get('dust').width=innerWidth*ratio;get('dust').height=skyHeight*ratio;ctx.scale(ratio,ratio);
+ for(let i=0;i<innerWidth*skyHeight/4100;i++){let size=Math.random()**5*2+.45;ctx.fillStyle='rgba(171,209,255,'+(.085+Math.random()*.38)+')';ctx.fillRect(Math.random()*innerWidth,Math.random()*innerHeight,size*(i%13?1:2.5),size)}
 }
 const h=document.querySelector('h1'),cue=document.querySelector('.scroll'),panel=document.querySelector('.panel'),mark=document.querySelector('.mark'),far=document.querySelector('.l1'),near=document.querySelector('.l2');
 function render(){
  waiting=false;
- const y=scrollY,H=panels[1].offsetTop,t=clip(y/H),still=reduce.matches;
+ const phone=phoneLayout.matches;
+ if(phone&&mobileReady){renderPhone();return}
+ if(!phone&&mobileReady){mobileReady=false;gapArt.style.clipPath=''}
+ // Resolve existing animations to their final geometry once on mobile.
+ const y=scrollY,H=panels[1].offsetTop,t=clip(y/H),still=reduce.matches||phone;
  const H2=panels[2].offsetTop,entry=clip(1-(H2-y)/innerHeight);
  const H3=ambition.offsetTop,progress=clip(1-(H3-y)/innerHeight);
  const H4=auditSlide.offsetTop,med=clip(1-(H4-y)/innerHeight);
@@ -3029,6 +3086,7 @@ function render(){
  showMedia(med,ideas,still);
  showSpecial(specialEntry,still);
  mark.style.opacity=Math.max(Number(mark.style.opacity),auRender(y,still));
+ if(phone){mobileReady=true;lastPhoneFrame={};renderPhone()}
 }
 function request(){if(!waiting){waiting=true;requestAnimationFrame(render)}}
 function jump(i,auto=false){window.scrollTo({top:panels[i].offsetTop,behavior:reduce.matches||auto?'instant':'smooth'})}
@@ -3076,6 +3134,12 @@ addEventListener('click',e=>{let a=e.target.closest('a[href^="#"]');if(!a||e.def
 addEventListener('hashchange',syncLab);
 addEventListener('scroll',request,{passive:true});
 addEventListener('resize',()=>{stars();request()});reduce.addEventListener('change',request);
+new ResizeObserver(()=>{if(phoneLayout.matches){mobileReady=false;request()}}).observe(gapArt);
 history.scrollRestoration='manual';stars();jump(indexFor(location.hash),true);render();
-document.fonts.ready.then(()=>{panels.forEach((el,i)=>startAt[i]=el.offsetTop);syncLab();request()});
+document.fonts.ready.then(()=>{
+ panels.forEach((el,i)=>startAt[i]=el.offsetTop);
+ if(phoneLayout.matches)mobileReady=false;
+ if(!phoneLayout.matches||scrollY===0||location.hash)syncLab();
+ request()
+});
 </script></body></html>
