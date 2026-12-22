@@ -1258,11 +1258,11 @@ main{overflow:clip}
 .auPanel p{color:#c6dcf8;line-height:1.4;text-wrap:pretty}
 .auPanel .auLead{font-size:1.055em;max-width:67em}
 .auSplit,.auClosing{display:grid;grid-template-columns:1.1fr 1fr;gap:6.5%;align-items:center;margin:var(--auGap) 0}
-.auSteps>div,.auPanel .auRoutes>a{display:flex;align-items:flex-start;gap:1.12em;padding:1.2em 0;font:inherit;letter-spacing:inherit;color:#f6fbff}
-.auSteps>div+div,.auRoutes>a+a{border-top:var(--auRule)}
-.auSteps>div:first-child,.auPanel .auRoutes>a:first-child{padding-top:0}
-.auSteps>div:last-child,.auPanel .auRoutes>a:last-child{padding-bottom:0}
-.auSteps small,.auRoutes small{font-size:.77em;line-height:1;color:var(--green);border:1px solid #57e4ce6e;padding:.37em .53em;border-radius:20px;letter-spacing:-.02em;flex:none;margin-top:.06em}
+.auPanel .auRoutes>*{display:flex;align-items:flex-start;gap:1.12em;padding:1.2em 0;font:inherit;letter-spacing:inherit;color:#f6fbff}
+.auRoutes>*+*{border-top:var(--auRule)}
+.auPanel .auRoutes>*:first-child{padding-top:0}
+.auPanel .auRoutes>*:last-child{padding-bottom:0}
+.auRoutes small{font-size:.77em;line-height:1;color:var(--green);border:1px solid #57e4ce6e;padding:.37em .53em;border-radius:20px;letter-spacing:-.02em;flex:none;margin-top:.06em}
 .auPanel .auRoutes>a:hover{text-decoration:none}
 .auRoutes a:hover h3{color:var(--green)}
 .auRoutes i{margin:auto 0 auto auto;color:#79e3dc;font-style:normal;font-size:1.24em;transition:transform .2s}
@@ -1292,18 +1292,14 @@ main{overflow:clip}
 .auMockTag{display:flex;align-items:center;gap:5px;justify-content:space-between;font-size:.8em;color:#546a85}
 .auMockTag b{color:#0962cd;font-weight:600}
 .auMock h3{margin:.65em 0 .75em;font-size:1.4em}
-.auOptions,.auSectorControls{display:flex;gap:.52em}
-.auOptions button,.auSectorControls button,.auSegments button{font-size:.9em;font-weight:530;line-height:1.22;border-radius:.64em;border:1px solid #b8d1f6;background:transparent;color:#174a91;padding:.73em 1.05em}
-.auOptions button{flex:auto}
+.auSectorControls{display:flex;gap:.52em}
+.auSectorControls button,.auSegments button{font-size:.9em;font-weight:530;line-height:1.22;border-radius:.64em;border:1px solid #b8d1f6;background:transparent;color:#174a91;padding:.73em 1.05em}
+
 .auMock button:hover{border-color:#096ae9}
-.auOptions [aria-pressed=true],.auSectorControls [aria-pressed=true]{color:white;background:#096ae9;border-color:#096ae9}
+.auSectorControls [aria-pressed=true]{color:white;background:#096ae9;border-color:#096ae9}
 .auMock :focus-visible{outline-color:#154c94}
 .auMock p{color:#304f75;font-size:.92em}
-.auVenn{display:block;width:100%;height:clamp(130px,20svh,220px);margin:.85em auto;font:570 16px Onest,Arial,sans-serif;letter-spacing:-.03em;text-anchor:middle;overflow:visible}
-.auVenn g{transition:transform .42s ease,opacity .28s}
-.auReach[data-mode=inside] .auInside{transform:translateX(46px)}
-.auReach[data-mode=inside] .auOutside{opacity:0;transform:translateX(-46px)}
-#auReachText{min-height:2.86em}
+
 .auSectorControls{margin-top:calc(var(--auGap)*.86);width:fit-content}
 .auSectorControls button{color:#cfdef4;border-color:#5786b4}
 .auSectorControls button[aria-pressed=true]{color:white;border-color:#398af8}
@@ -1352,16 +1348,16 @@ main{overflow:clip}
  .auScene{--auM:14px;--auH:1.32em}
  .auSplit,.auClosing{gap:4%}.auPanel h2{font-size:3.53vw}
  .auPanel .auFoot{gap:2%}.auFoot p{font-size:13px}
- .auMock{padding:1.2em}.auMock h3{font-size:1.24em}.auOptions button{padding:.69em .48em}
- .auMockTag{font-size:.76em}.auSteps>div,.auPanel .auRoutes>a{gap:.7em}
+ .auMock{padding:1.2em}.auMock h3{font-size:1.24em}
+ .auMockTag{font-size:.76em}.auPanel .auRoutes>*{gap:.7em}
  .auEvidence>div{gap:.8em}.auEvidence div b{font-size:3em}
 }
 @media(min-width:761px) and (max-height:790px){
  .auScene{padding:58px 0 20px;--auGap:3.9svh;--auM:clamp(13px,min(1.29vw,2.34svh),18px);--auH:1.3em}
  .auPanel h2{font-size:min(3.43vw,5.75svh)}
  .auPanel .auFoot{padding-top:2.33svh}
- .auSteps>div,.auPanel .auRoutes>a{padding:.93em 0}
- .auMock{padding:1.25em}.auVenn{height:19svh}
+ .auPanel .auRoutes>*{padding:.93em 0}
+ .auMock{padding:1.25em}
  .auJourney svg{height:12svh}
  #auOrbit{max-height:46svh}
 }
@@ -1371,12 +1367,12 @@ main{overflow:clip}
  .auPanel .auLead{font-size:1em}
  .auSplit,.auClosing{display:block}.auMap{margin:-6px 0 18px}
  #auOrbit{max-height:24svh}
- .auSteps>div,.auPanel .auRoutes>a{gap:10px;padding:1.08em 0}
- .auSteps small,.auRoutes small{font-size:.79em}
+ .auPanel .auRoutes>*{gap:10px;padding:1.08em 0}
+ .auRoutes small{font-size:.79em}
  .auPanel .auFoot{flex-wrap:wrap;justify-content:flex-start;gap:13px 15px}
  .auPanel .auFoot p{flex:0 0 100%;font-size:1em}
  .auMock{margin-top:20px;padding:1.22em}.auMock h3{font-size:1.28em}
- .auVenn{height:125px}.auOptions button{font-size:.88em;padding:.76em .44em}
+ 
  .auSectorControls{width:100%;gap:6px}.auSectorControls button{font-size:12px;padding:.68em .42em;flex:1 1 auto}
  .auJourney{display:block}.auJourney>div{display:grid;grid-template-columns:24% 1fr;column-gap:4%;align-items:center}
  .auJourney svg{grid-row:1/4;max-width:100%;height:auto;margin:0}
@@ -1395,19 +1391,10 @@ main{overflow:clip}
 #special .spDecision a.auToNext span{font-size:1.24em;color:inherit}
 @media(max-width:760px){#special .spDecision a.auToNext{margin-top:16px}}
 
-@media (min-width:761px) and (min-height:791px) and (max-height:900px){
- #audience-growth{--auGap:3.75svh}
- #audience-growth .auVenn{height:18svh}
- #audience-growth .auSteps>div{padding-block:.98em}
- #audience-growth .auSteps>div:first-child{padding-top:0}
- #audience-growth .auSteps>div:last-child{padding-bottom:0}
-}
-.auReach[data-mode=inside] .auInside text{transform:translateX(25px)}
 @media(max-width:760px){#auTitle em{display:block}}
 
 #auDetails #auClear{width:auto;height:auto;white-space:nowrap;margin:.3em 0;display:inline-block}
 @media(min-width:761px) and (max-height:900px){#audience{--auGap:3.85svh}#audience-b2b{--auGap:3.25svh}#audience-sectors .auJourney{margin:3.6svh 0}}
-
 
 /* Milestones for the first 90 days */
 .roadLine{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4.6%;margin:var(--auGap) 0;padding:0;list-style:none}
@@ -2026,7 +2013,7 @@ main{overflow:clip}
     </svg>
    </div>
    <div class="auRoutes">
-    <a href="#audience-growth"><small>01</small><div><h3>Увеличить бюджеты действующих клиентов</h3><p>Измерить, сколько встреч добавила кампания. Если результат устроит застройщика, подключить другие ЖК.</p></div><i>↓</i></a>
+    <div><small>01</small><div><h3>Повысить эффективность текущих кампаний</h3><p>При том же бюджете найти аудитории и креативы, которые снижают стоимость целевого лида. Увеличивать бюджет, пока CPA не превышает лимит клиента.</p></div></div>
     <a href="#audience-sectors"><small>02</small><div><h3>Привлечь новых рекламодателей</h3><p>Начать с покупателей баннеров Циана. Проверить спрос у банков, страховщиков, ремонтных и мебельных компаний.</p></div><i>↓</i></a>
     <a href="#audience-b2b"><small>03</small><div><h3>Проверить спрос на отдельный B2B-продукт</h3><p>Дать агентствам возможность выбирать сегменты Циана в привычном рекламном кабинете.</p></div><i>↓</i></a>
    </div>
@@ -2034,40 +2021,9 @@ main{overflow:clip}
   <div class="auFoot"><p><b>Рост выручки</b> Больше платящих клиентов, больше кампаний на клиента и выше средний чек.</p></div>
  </div>
 </section>
-<section id="audience-growth" class="auScene" aria-labelledby="auReachTitle">
- <div class="panel auPanel">
-  <div class="eyebrow">09 &nbsp;/&nbsp; Циан.Аудитория &emsp;·&emsp; Действующие клиенты</div>
-  <h2 id="auReachTitle">За что застройщик <em>заплатит снова?</em></h2>
-  <p class="auLead">В <a class="auRef" href="https://arwm.ru/expertise/medijnaya-reklama-na-czian-v-13-raza-bolshe-zvonkov-v-nesezon" target="_blank" rel="noopener noreferrer">кейсе ЖК Aquatoria ↗</a> повышение ставки перестало давать больше звонков. Здесь стоит проверить внешний охват.</p>
-  <div class="auSplit">
-   <div class="auSteps">
-    <div><small>01</small><div><h3>Найти, где охват перестал расти</h3><p>Сравнить затраты, охват и встречи по ЖК. Проверить, не сократился ли выбор квартир.</p></div></div>
-    <div><small>02</small><div><h3>Показать, кого можно привлечь</h3><p>В кабинете дать прогноз дополнительного охвата по району и бюджету покупки. Исключить повторы между площадками.</p></div></div>
-    <div><small>03</small><div><h3>Проверить результат для клиента</h3><p>Сравнить стоимость встречи в двух кампаниях — с сегментами Циана и с обычными настройками клиента.</p></div></div>
-   </div>
-   <div class="auMock auReach" data-mode="network">
-    <div class="auMockTag"><b>Гипотеза для кабинета</b><span>Схема без масштаба</span></div>
-    <h3>Где найти новых покупателей?</h3>
-    <div class="auOptions" role="group" aria-label="Выбрать охват кампании">
-     <button type="button" data-reach="inside" aria-pressed="false">Только Циан</button>
-     <button type="button" data-reach="network" aria-pressed="true">Циан + внешние сети</button>
-    </div>
-    <svg viewBox="0 0 414 158" aria-hidden="true" class="auVenn">
-     <defs><clipPath id="auInsideClip"><circle cx="161" cy="79" r="74"/></clipPath></defs>
-     <g class="auInside"><circle cx="161" cy="79" r="74" fill="#2079f6"/><text x="136" y="85" fill="#fff">Циан</text></g>
-     <g class="auOutside"><circle cx="253" cy="79" r="74" fill="#56e1c7"/><circle cx="253" cy="79" r="74" clip-path="url(#auInsideClip)" fill="#0a49a3"/>
-      <text x="278" y="74" fill="#063353">Новый</text><text x="278" y="93" fill="#063353">охват</text><text x="207" y="82" font-size="10" fill="#fff">Повторы</text>
-     </g>
-    </svg>
-    <p id="auReachText" aria-live="polite">В прирост входят только те, кто увидел рекламу во внешней сети и не видел её на Циане.</p>
-   </div>
-  </div>
-  <div class="auFoot"><p><b>Условие продолжения</b> Клиент получил больше встреч по приемлемой цене и увеличил бюджет на Циане.</p><a href="#audience-sectors" class="auDown">Новые клиенты <span aria-hidden="true">↓</span></a></div>
- </div>
-</section>
 <section id="audience-sectors" class="auScene" aria-labelledby="auSectorTitle">
  <div class="panel auPanel">
-  <div class="eyebrow">10 &nbsp;/&nbsp; Циан.Аудитория &emsp;·&emsp; Новые отрасли</div>
+  <div class="eyebrow">09 &nbsp;/&nbsp; Циан.Аудитория &emsp;·&emsp; Новые отрасли</div>
   <h2 id="auSectorTitle">Кто ещё готов платить <em>за доступ к аудитории?</em></h2>
   <p class="auLead">Пока человек выбирает квартиру, ему может понадобиться ипотека. Ближе к переезду — ремонт и мебель.</p>
   <div class="auSectorControls" role="group" aria-label="Гипотезы для трёх отраслей">
@@ -2094,7 +2050,7 @@ main{overflow:clip}
 </section>
 <section id="audience-b2b" class="auScene" aria-labelledby="auPartnerTitle">
  <div class="panel auPanel">
-  <div class="eyebrow">11 &nbsp;/&nbsp; Циан.Аудитория &emsp;·&emsp; Самостоятельный B2B-продукт</div>
+  <div class="eyebrow">10 &nbsp;/&nbsp; Циан.Аудитория &emsp;·&emsp; Самостоятельный B2B-продукт</div>
   <h2 id="auPartnerTitle">Как продавать аудитории <em>через партнёров?</em></h2>
   <p class="auLead">Гипотеза — агентство выбирает сегмент Циана в привычном рекламном кабинете, а платформа платит Циану за его использование.</p>
   <div class="auSplit auPartners">
@@ -2121,7 +2077,7 @@ main{overflow:clip}
 </section>
 <section id="first-90-days" class="auScene" aria-labelledby="roadTitle">
  <div class="panel auPanel">
-  <div class="eyebrow">12 &nbsp;/&nbsp; Общий план действий</div>
+  <div class="eyebrow">11 &nbsp;/&nbsp; Общий план действий</div>
   <h2 id="roadTitle">Первые 90 дней <em>работы с тремя продуктами</em></h2>
   <p class="auLead">Изучу медийную рекламу, спецпроекты и «Циан.Аудиторию» параллельно. Вместе с командой расставлю приоритеты.</p>
   <ol class="roadLine">
@@ -2149,7 +2105,7 @@ main{overflow:clip}
 </section>
 <section id="growth-plan" class="auScene" aria-labelledby="auEndTitle">
  <div class="panel auPanel">
-  <div class="eyebrow">13 &nbsp;/&nbsp; Оценка потенциала &emsp;·&emsp; Рекламная выручка</div>
+  <div class="eyebrow">12 &nbsp;/&nbsp; Оценка потенциала &emsp;·&emsp; Рекламная выручка</div>
   <h2 id="auEndTitle">Как проверить, <em>хватит ли инициатив для ×2?</em></h2>
   <p class="auLead">Сравню два сценария за один и тот же год — при текущем плане и с новыми инициативами. Рыночные условия в обоих одинаковы.</p>
   <div class="auClosing">
@@ -2608,7 +2564,7 @@ function showSpecial(amount,still,stableHeight=0){
 
 get('spProofDetail').addEventListener('close',()=>get('spProofDetail').querySelectorAll('details[open]').forEach(d=>d.open=false));
 
-const auDeck=panels.slice(8), auIntro=get('audience'),auPanel=auIntro.querySelector('.auPanel'),auMark=get('auTitle').firstElementChild,auAtlas=get('auOrbit'),auBody=auIntro.querySelector('.auMap'),auRest=[...auIntro.querySelectorAll('.eyebrow, #auTitle em, .auLead, .auRoutes>a,.auFoot')];
+const auDeck=panels.slice(8), auIntro=get('audience'),auPanel=auIntro.querySelector('.auPanel'),auMark=get('auTitle').firstElementChild,auAtlas=get('auOrbit'),auBody=auIntro.querySelector('.auMap'),auRest=[...auIntro.querySelectorAll('.eyebrow, #auTitle em, .auLead, .auRoutes>*,.auFoot')];
 const auNodes=Array.from({length:62},(_,i)=>{
  const a=i*2.39996323,r=Math.sqrt((i+.4)/62),x=(63+158*r)*Math.cos(a),y=(55+78*r)*Math.sin(a),dot=document.createElementNS('http://www.w3.org/2000/svg','circle');
  dot.setAttribute('r',i%9===1?4.7:1.55+i%5*.44);dot.setAttribute('fill',i%3===0?'#64f8d8':i%4===0?'#fff':'#75c4ff');
@@ -2669,10 +2625,6 @@ function auChoice(selector,handler){
   buttons.forEach(el=>el.setAttribute('aria-pressed',el===button?'true':'false'));handler(button.getAttribute(selector));
  });
 }
-auChoice('data-reach',mode=>{
- document.querySelector('.auReach').dataset.mode=mode;
- get('auReachText').textContent=mode==='inside'?'Внутри Циана считаем уникальных зрителей кампании. Повторный показ тому же человеку охват не увеличивает.':'В прирост входят только те, кто увидел рекламу во внешней сети и не видел её на Циане.';
-});
 const sectorCopy={
  bank:['Выбирает квартиру','Человек сравнивает квартиры в одном ценовом диапазоне. Потребность в ипотеке пока гипотеза.','Рассчитать платёж','Реклама ведёт в калькулятор банка. Пользователь сам решает, подавать ли заявку.','Стоимость привлечения заёмщика','Сначала сравним стоимость качественной заявки, затем проверим, сколько кредитов банк выдал дополнительно.','M94 41l23-15 23 15ZM99 48v19m12-19v19m12-19v19m12-19v19M94 73h46'],
  home:['Смотрит планировки','Человек смотрит квартиры без отделки или готовые новостройки. Планирует ли он уже ремонт или переезд?','Оценить расходы','Подрядчик предлагает смету ремонта, мебельная сеть — подбор мебели под планировку.','Стоимость заказа','Сколько стоит получить договор на ремонт или заказ мебели? Сравним с обычной рекламой партнёра.','M97 46V36Q97 30 103 30H131Q137 30 137 36V46M102 57H132M102 57V51A5 5 0 0 0 92 51V66H142V51A5 5 0 0 0 132 51V57M97 66V71M137 66V71'],
@@ -2841,7 +2793,7 @@ addEventListener('keydown',e=>{
 const priorityDialog=get('spProofDetail');
 get('spProof').onclick=()=>{showRisk();priorityDialog.showModal();priorityDialog.scrollTop=0};
 priorityDialog.onclick=e=>{if(e.target===priorityDialog)priorityDialog.close()};
-function indexFor(hash){if(labRoute.test(hash)||/^#media-(overview|test-[1-8])$/.test(hash))return panels.indexOf(mediaSlide);return Math.max(0,panels.findIndex(el=>el.id===hash.replace(/^#(track-)?/,'')))}
+function indexFor(hash){if(hash==='#audience-growth')hash='#audience';if(labRoute.test(hash)||/^#media-(overview|test-[1-8])$/.test(hash))return panels.indexOf(mediaSlide);return Math.max(0,panels.findIndex(el=>el.id===hash.replace(/^#(track-)?/,'')))}
 addEventListener('keydown',e=>{if(e.metaKey||e.altKey||e.ctrlKey||document.querySelector('dialog[open]'))return;if(e.key==='ArrowRight'&&current<panels.length-1)jump(current+1);if(e.key==='ArrowLeft'&&current>0)jump(current-1)});
 addEventListener('click',e=>{let a=e.target.closest('a[href^="#"]');if(!a||e.defaultPrevented||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
  e.preventDefault();if(labRoute.test(a.hash)){openLab(a.hash,true);return}jump(indexFor(a.hash))});
