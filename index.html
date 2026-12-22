@@ -817,7 +817,6 @@ main{overflow:clip}
 .resultsIntro,.hypTitle,.formatLinks{display:flex;align-items:center}
 .resultsIntro{justify-content:space-between;gap:12px}
 .resultsIntro p{color:#c6dbf4;font-size:var(--rb)}
-#formats #adResearch{color:#9ed4ff;font-size:var(--cap);font-weight:550;flex:none}
 .proposalGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:3%;row-gap:clamp(17px,3.4svh,46px);margin-top:clamp(20px,3.3svh,48px)}
 .proposal{min-width:0;display:flex;flex-direction:column;border-top:var(--sep);padding-top:clamp(9px,1.65svh,22px)}
 .hypTitle{gap:9px;line-height:1.16}
@@ -867,7 +866,7 @@ main{overflow:clip}
 #formats .formatLinks a{font-size:inherit;color:#a6d6ff;font-weight:535;justify-content:center}
 #formats .formatLinks a:first-child{color:#fff;background:#126ada;border:1px solid #268bf9;padding:.49em .85em;border-radius:8px}
 #formats .formatLinks a:first-child:hover{background:#187cf4;text-decoration:none}
-#formats .formatLinks a:nth-child(2){color:#ebf3ff}
+
 @media(min-width:861px) and (max-width:1100px){
  .proposalGrid{column-gap:2.25%}
  .hypTitle h3{font-size:clamp(15px,1.69vw,18px)}
@@ -1603,21 +1602,9 @@ main{overflow:clip}
   <div class="sTop"><b>Пессимистичный</b><strong>+8%</strong><span>≈ 37 мес.</span></div>
   <p>Внешний шок при том же плане. В первый год рост как в 2022-м, затем предполагаем возврат к +33,7% в год.</p></div></div>
 </div>
-<div class="takeaway"><span><a class="bridgeLink" href="#ambition">Сколько должны принести новые инициативы, чтобы удвоиться за два года? <span aria-hidden="true">↓</span></a></span>
-<button id="explain" aria-haspopup="dialog">Как считаю&nbsp; ＋</button></div>
+<div class="takeaway"><span><a class="bridgeLink" href="#ambition">Сколько должны принести новые инициативы, чтобы удвоиться за два года? <span aria-hidden="true">↓</span></a></span></div>
 </div>
 </section>
-<dialog id="method" aria-labelledby="calcTitle"><form method="dialog"><button aria-label="Закрыть">×</button></form>
-<h3 id="calcTitle">Откуда взялись сроки до ×2</h3>
-<p>Цель кейса — удвоить выручку всего рекламного направления. Срок в задании открыт. Для иллюстрации беру темпы медийной выручки и допускаю равномерный рост внутри каждого года.</p>
-<h4>База · около 29 месяцев</h4>
-<p>За 12 месяцев по сентябрь 2026 года медийная выручка составила 1 970 млн ₽ против 1 473 млн ₽ годом ранее (+33,7%). Если такой темп сохранится, удвоение займёт 28,6 месяца. Прошлый рост включал новые запуски. Чтобы оценить текущий план, нужно отдельно проверить продления и доступные рекламные места.</p>
-<h4>Амбициозный · цель за 24 месяца</h4>
-<p>Два года — пример для обратного расчёта. Нужен ежегодный рост на 41,4% (√2 − 1), на 7,7 п. п. выше базового. При той же рыночной ситуации зелёная область показывает, сколько должны добавить инициативы сверх базы. Из продаж новых мест вычитаю бюджеты, перенесённые с других размещений Циана.</p>
-<h4>Стресс · около 37 месяцев</h4>
-<p>При том же плане допускаю один слабый год с ростом на 8%, как в 2022-м, затем восстановление до +33,7% в год. До удвоения получится 37,4 месяца. Фиолетовая область показывает выручку под риском. Ставка, спрос и новые запуски связаны. Если один клиент сократил бюджет сразу по нескольким причинам, потери учитываю один раз. Восемь процентов — исторический ориентир для стресс-сценария. Вклад каждого риска отдельно не оценён.</p>
-<p class="note">Заливка сравнивает выручку на одинаковые даты в первые два года. Сроки считаю по сложному росту. Для постоянного темпа срок в месяцах равен 12 × ln(2) / ln(1 + темп). Для стресса — 12 + 12 × ln(2 / 1,08) / ln(1 970 / 1 473).</p>
-</dialog>
 <section id="ambition" aria-labelledby="gapQuestion">
  <div class="panel bridgePanel">
   <div class="eyebrow gapIntro">03&ensp;/&ensp;Амбициозный сценарий&emsp;·&emsp;×2 за два года</div>
@@ -1639,8 +1626,7 @@ main{overflow:clip}
    </div>
    <div class="gapAmounts"><div><b>3 940 млн ₽</b><span>Цель ×2 за два года</span></div><div><b>3 524 млн ₽</b><span>При росте на 33,7% в год</span></div></div>
   </div>
-  <div class="gapContext"><span>Разница в годовой медийной выручке к концу второго года.</span>
-  <button type="button" class="gapInfo" id="gapInfo" aria-haspopup="dialog" aria-controls="gapMethod">Показать расчёт <i aria-hidden="true">＋</i></button></div>
+  <div class="gapContext"><span>Разница в годовой медийной выручке к концу второго года.</span></div>
   <div class="growthAgenda">
    <h3>Что даст больший прирост выручки? <small>Выбор стратегии</small></h3>
    <ol><li class="growthItem">
@@ -1662,19 +1648,6 @@ main{overflow:clip}
   <div class="growthFoot"><b><a class="mediaLink" href="#media">Начну с медийной рекламы <span>↓</span></a></b><span>Где не хватает показов, а где — рекламодателей?</span></div>
  </div>
 </section>
-<dialog id="gapMethod" aria-labelledby="gapHow">
-<form method="dialog"><button aria-label="Закрыть">×</button></form>
-<h3 id="gapHow">Как получились 416 млн ₽</h3>
-<p>Для примера беру два года. В кейсе срок не задан. Цель касается всего рекламного направления, а в открытой отчётности ориентиром служит медийная выручка группы. В Циане я бы сверил эту строку с выручкой трёх продуктов.</p>
-<h4>Отправная точка · 1 970 млн ₽</h4>
-<p>За 12 месяцев по сентябрь 2026 года складываю 445 млн ₽ за IV квартал 2025 года и 1 525 млн ₽ за 9 месяцев 2026 года. За предыдущие 12 месяцев получаем 335 + 1 138 = 1 473 млн ₽.</p>
-<div class="gapSources"><a href="https://ir.ciangroup.ru/files/ru/cian-q4-2025-financial-results-rus.pdf#page=6" rel="noopener" target="_blank">Отчёт за 2025 год ↗</a><a href="https://ir.ciangroup.ru/files/ru/cian-q3-2026-financial-results-rus.pdf#page=6" rel="noopener" target="_blank">Отчёт за 9 месяцев 2026 года ↗</a></div>
-<h4>Базовый сценарий · 3 524 млн ₽</h4>
-<p>Если темп сохранится на два года, годовая выручка составит 1 970 × (1 970 / 1 473)² ≈ 3 524 млн ₽. Беру точное отношение, на слайде округляю темп до 33,7%.</p>
-<h4>Амбициозный сценарий · 3 940 млн ₽</h4>
-<p>При удвоении получаем 1 970 × 2 = 3 940 млн ₽. В конце второго года инициативы должны принести ещё 3 940 − 3 524 = <b>416 млн ₽</b> годовой выручки сверх базы при тех же рыночных условиях.</p>
-<p class="note">Для каждого сегмента проверю, какой из трёх продуктов клиенты готовы купить первым и продлить. Выручку от новых рекламодателей учитываю только в продажах соответствующих продуктов. Из прироста исключаю перенос бюджета между продуктами и продажи, уже включённые в базу.</p>
-</dialog>
 
 <section id="media" aria-labelledby="auditTitle"><div class="panel auditPanel">
  <div class="eyebrow">04 &nbsp;/&nbsp; Ревизия текущих форматов &emsp;·&emsp; 1 из 2</div>
@@ -1689,7 +1662,6 @@ main{overflow:clip}
     <p><b>Продления</b>Повторные покупки и изменение бюджета</p>
    </div>
    <table class="auditTable" aria-label="Метрики по форматам для проверки"><thead><tr><th scope="col"><a href="https://www.cian.ru/novosti-kak-developeru-rabotat-so-sprosom-s-pomoschju-medijnoj-reklamy-obzor-medijnyh-formatov-na-tsian-343171/" target="_blank" rel="noopener">Форматы Циана ↗</a></th><th scope="col">Что получает рекламодатель</th></tr></thead><tbody><tr><th scope="row"><svg viewBox="0 0 44 36" aria-hidden="true"><rect x="1" y="1" width="42" height="34" rx="4"/><path d="M1 7H43M5 4H7M9 4H11M6 27h13m6 0h13M6 31h13m6 0h13"/><path class="adSpot" d="M4 10H40V22H4Z"/></svg><div><b>Брендирование</b><small>Главная · CPM</small></div></th><td>Уникальный охват<small>Частота и цена охвата</small></td></tr><tr><th scope="row"><svg viewBox="0 0 44 36" aria-hidden="true"><rect x="1" y="1" width="42" height="34" rx="4"/><path d="M1 7H43M5 4H7M9 4H11M6 12h26M6 30h25"/><path class="adSpot" d="M4 16H40V26H4Z"/></svg><div><b>Параллакс</b><small>Поиск · CPM</small></div></th><td>Доля видимых показов<small>Время в зоне видимости</small></td></tr><tr><th scope="row"><svg viewBox="0 0 44 36" aria-hidden="true"><rect x="1" y="1" width="42" height="34" rx="4"/><path d="M1 7H43M5 4H7M9 4H11M6 20h15v11H6zM25 21h13m-13 5h10m-10 5h7"/><path class="adSpot" d="M4 10H40V16H4Z"/></svg><div><b>Перетяжка</b><small>Карточка · CPM</small></div></th><td>Охват посетителей карточек<small>Частота и кликабельность</small></td></tr><tr><th scope="row"><svg viewBox="0 0 44 36" aria-hidden="true"><rect x="1" y="1" width="42" height="34" rx="4"/><path d="M1 7H43M5 4H7M9 4H11M6 12h8v3H6zm11 1h16M6 27h8v3H6zm11 1h15"/><path class="adSpot" d="M5 18H39V24H5Z"/></svg><div><b>ТГБ</b><small>Поиск и карточки · CPC</small></div></th><td>Цена целевого обращения<small>CTR и конверсия в обращение</small></td></tr></tbody></table>
-   <button type="button" id="auditInfo" aria-haspopup="dialog">Как считаю метрики и выбираю тест ＋</button>
   </div>
   <div class="auditTalk">
    <div><h3><i>02</i>Разберу сделки с коммерцией</h3><p>Какие форматы трудно продать или запустить? Что клиенты просили, но мы не смогли предложить? Соберу идеи менеджеров.</p></div>
@@ -1699,34 +1671,10 @@ main{overflow:clip}
  </div>
  <div class="auditLast"><span>Если клиенту не хватает отдачи, улучшу текущий формат. Если спрос превышает число доступных показов, проверю новое место.</span><a href="#formats">Какие форматы проверю ↓</a></div>
 </div></section>
-<dialog id="auditDetail" aria-labelledby="auditDetailTitle"><form method="dialog"><button aria-label="Закрыть">×</button></form>
-<h3 id="auditDetailTitle">Как найду причину потерь</h3>
-<p>Это план анализа. Фактические показатели нужны из рекламного сервера, договоров и CRM. Сравню каждый формат по городу, устройству, аудитории и неделе. Отдельно проверю прямые сделки, бонусные показы и внутреннюю рекламу.</p>
-<h4>1. Доля выкупа и упущенный спрос</h4>
-<p><b>Доля выкупа (sell-through)</b> = забронированные показы / прогноз доступных для продажи показов до бронирования. Сверю брони с фактическими показами. Для размещений по дням сравню проданные и доступные дни. Для оплаты за клики без бронирования показов проверю освоение бюджета и долю показов платных кампаний.</p>
-<p>По CRM соберу сумму заказов, где отказ связан именно с нехваткой мест. Исключу повторные заявки и бюджеты, которые в итоге перешли в другой формат Циана.</p>
-<h4>2. Сколько запросов заполняем</h4>
-<p><b>Fill rate</b> = запросы, на которые вернулась реклама / все валидные запросы к месту. Отдельно посчитаю долю платных ответов и сколько вернувшихся объявлений реально показались. Низкое заполнение при высоком выкупе может означать ошибку показа или слишком узкий таргетинг.</p>
-<h4>3. Сколько приносит место</h4>
-<p><b>Выручка на 1 000 доступных показов</b> = 1 000 × выручка / все доступные возможности показа, включая незаполненные. Для сравнения посчитаю eCPM по фактическим показам. В ТГБ с оплатой за клик отдельно проверю долю кликов (CTR), их цену и стоимость уникального целевого обращения.</p>
-<h4>4. Покупают ли снова</h4>
-<p>Доля повторных покупок = рекламодатели, заказавшие следующую кампанию / все рекламодатели с завершённым периодом наблюдения. Длительность периода выберу по обычному циклу закупки. Годовые договоры сравню по срокам продления.</p>
-<p>Сопоставлю расходы тех же клиентов за равные периоды с учётом сезонности. Включу нулевые расходы ушедших клиентов. Новых рекламодателей посчитаю отдельно. Сверю бюджет по формату и по Циану в целом, чтобы увидеть переносы.</p>
-<h4>5. Что защищаю в поиске</h4>
-<p>Общие защитные метрики — доля пользователей, обратившихся по объявлению, и время загрузки выдачи на 75-м процентиле. Сравню с контрольной группой. Допустимое ухудшение зафиксирую до теста.</p>
-<details class="auditMore"><summary>Что проверю дополнительно для каждого формата</summary>
-<ul><li><b>Брендирование</b> — переходы с главной в поиск.</li><li><b>Параллакс</b> — уходы из поиска, скорость загрузки.</li><li><b>Перетяжка</b> — обращения по основному объявлению.</li><li><b>ТГБ</b> — случайные клики и обращения по всей выдаче.</li></ul>
-</details>
-<h4>6. Как выберу первый эксперимент</h4>
-<p>С коммерцией разберу последние выигранные и проигранные сделки. Если причина в согласовании или запуске, сначала упрощу процесс. Если покупателям трудно понять предложение, сопоставлю наблюдения с данными по кликам и качественным обращениям.</p>
-<p>Проверю, есть ли похожий продукт в индивидуальных размещениях Циана. Приоритет дам гипотезе, где повторяется проблема, есть готовый к платному пилоту клиент и можно измерить дополнительную выручку с учётом переносов бюджета.</p>
-<p class="note"><a href="https://www.cian.ru/novosti-kak-developeru-rabotat-so-sprosom-s-pomoschju-medijnoj-reklamy-obzor-medijnyh-formatov-na-tsian-343171/" target="_blank" rel="noopener">Обзор Циана ↗</a> &nbsp; <a href="https://promo.cian.site/display_advertising" target="_blank" rel="noopener">Каталог и оплата ↗</a><br>CPM — оплата за тысячу показов. CPC — оплата за клик. ТГБ — текстово-графический блок. Внешние размещения «Циан.Аудитории» рассматриваю отдельно.</p>
-</dialog>
 <section id="formats" class="withResults" aria-labelledby="mediaTitle"><div class="panel mediaPanel">
  <div class="eyebrow">05&ensp;/&ensp;Медийная реклама &emsp;·&emsp; 2 из 2</div>
  <h2 id="mediaTitle">Какие форматы <em>проверю в выдаче Циана?</em></h2>
- <div class="resultsIntro"><p>Идеи взял у зарубежных площадок. Спрос проверю с рекламодателями, эффект — в A/B-тестах.</p>
-  <a id="adResearch" href="#media-overview" aria-haspopup="dialog">Обзор 56 кейсов ↗</a></div>
+ <div class="resultsIntro"><p>Изучил 56 зарубежных кейсов и отобрал шесть идей для Циана. Спрос проверю с рекламодателями, эффект — в A/B-тестах.</p></div>
  <div class="proposalGrid"><article class="proposal" id="adDemo0" aria-labelledby="format0">
    <div class="hypTitle"><small>01</small><h3 id="format0">Карусель квартир</h3></div>
    <a class="adFrame" href="#media-demo-1" aria-haspopup="dialog" aria-label="Открыть макет в выдаче Циана. Карусель квартир">
@@ -1734,7 +1682,7 @@ main{overflow:clip}
     <div class="previewScene"><div class="adName"><b>Квартиры до 14 млн ₽</b><span>‹　1 / 5　›</span></div><div class="aptRow"><div class="apt"><svg viewBox="0 0 118 90" aria-hidden="true"><path d="M11 8H82V30H103V84H11Z" stroke="#215598" stroke-width="3.1" fill="#fafcff"/><path d="M12 19h23v10H12z M59 60h20v21H59z M84 44h16v13H84z" stroke="#99b8da" fill="#dbeafe" stroke-width=".8"/><path d="M11 35H29M39 35H52V8M52 35H60M70 35H82M52 84V52M52 42V35M11 53H21M32 53H52" stroke="#315d94" stroke-width="2" fill="none"/><path d="M29 35V25Q39 25 39 35M52 42H62Q62 52 52 52M21 53V64Q32 64 32 53" fill="none" stroke="#7195c4" stroke-width="1"/><path d="M18 84H42M65 84H91M20 8H42M82 15V26" stroke="#9bdefb" stroke-width="3.3"/></svg><b>48,2 м²</b><span>12,4 млн ₽</span></div><div class="apt"><svg viewBox="0 0 118 90" aria-hidden="true"><path d="M7 15H47V6H110V82H7Z" stroke="#215598" stroke-width="3.1" fill="#fafcff"/><path d="M10 19h14v21H10z M85 9h20v11H85z M10 65h30v14H10z M83 57h22v12H83z" stroke="#99b8da" fill="#dbeafe" stroke-width=".8"/><path d="M44 15V32M44 43V82M7 45H23M34 45H60M71 45H109M74 6V23M74 34V45M69 45V82" stroke="#315d94" stroke-width="2" fill="none"/><path d="M44 32H33Q33 43 44 43M23 45V56Q34 56 34 45M74 23H85Q85 34 74 34" fill="none" stroke="#7195c4" stroke-width="1"/><path d="M13 82H35M77 82H103M110 27V39M81 6H103" stroke="#9bdefb" stroke-width="3.3"/></svg><b>51,6 м²</b><span>13,1 млн ₽</span></div><div class="apt"><svg viewBox="0 0 118 90" aria-hidden="true"><path d="M6 12H112V55H96V81H6Z" stroke="#215598" stroke-width="3.1" fill="#fafcff"/><path d="M10 16h24v13H10z M43 15h13v23H43z M77 17h30v12H77z M10 62h20v15H10z M73 60h19v12H73z" stroke="#99b8da" fill="#dbeafe" stroke-width=".8"/><path d="M39 12V34M39 45V81M6 49H18M29 49H39M39 56H51M62 56H96M69 81V56M71 12V30M71 41V56M71 36H89M100 36H112" stroke="#315d94" stroke-width="2" fill="none"/><path d="M39 34H28Q28 45 39 45M18 49V60Q29 60 29 49M71 30H82Q82 41 71 41M51 56V67Q62 67 62 56" fill="none" stroke="#7195c4" stroke-width="1"/><path d="M12 12H30M77 12H101M15 81H32M75 81H92" stroke="#9bdefb" stroke-width="3.3"/></svg><b>54,8 м²</b><span>13,9 млн ₽</span></div></div></div>
    </a>
    <p>В одном баннере можно пролистать квартиры по своим фильтрам.</p>
-   <div class="formatLinks"><a href="#media-demo-1" aria-haspopup="dialog">Макет в выдаче →</a><a href="#media-test-1" aria-haspopup="dialog">A/B-тест</a><a href="#media-study-1" aria-haspopup="dialog" aria-label="Открыть пример Daft.ie и источник">Daft.ie ↗</a></div>
+   <div class="formatLinks"><a href="#media-demo-1" aria-haspopup="dialog">Макет в выдаче →</a><a href="#media-study-1" aria-haspopup="dialog" aria-label="Открыть пример Daft.ie и источник">Daft.ie ↗</a></div>
   </article><article class="proposal" id="adDemo4" aria-labelledby="format4">
    <div class="hypTitle"><small>02</small><h3 id="format4">Подборка для скачивания</h3></div>
    <a class="adFrame" href="#media-demo-5" aria-haspopup="dialog" aria-label="Открыть макет в выдаче Циана. Подборка для скачивания">
@@ -1742,7 +1690,7 @@ main{overflow:clip}
     <div class="previewScene"><div class="packShot"><div class="packGraphic"><svg viewBox="0 0 118 90" aria-hidden="true"><path d="M11 8H82V30H103V84H11Z" stroke="#215598" stroke-width="3.1" fill="#fafcff"/><path d="M12 19h23v10H12z M59 60h20v21H59z M84 44h16v13H84z" stroke="#99b8da" fill="#dbeafe" stroke-width=".8"/><path d="M11 35H29M39 35H52V8M52 35H60M70 35H82M52 84V52M52 42V35M11 53H21M32 53H52" stroke="#315d94" stroke-width="2" fill="none"/><path d="M29 35V25Q39 25 39 35M52 42H62Q62 52 52 52M21 53V64Q32 64 32 53" fill="none" stroke="#7195c4" stroke-width="1"/><path d="M18 84H42M65 84H91M20 8H42M82 15V26" stroke="#9bdefb" stroke-width="3.3"/></svg><svg viewBox="0 0 118 90" aria-hidden="true"><path d="M6 12H112V55H96V81H6Z" stroke="#215598" stroke-width="3.1" fill="#fafcff"/><path d="M10 16h24v13H10z M43 15h13v23H43z M77 17h30v12H77z M10 62h20v15H10z M73 60h19v12H73z" stroke="#99b8da" fill="#dbeafe" stroke-width=".8"/><path d="M39 12V34M39 45V81M6 49H18M29 49H39M39 56H51M62 56H96M69 81V56M71 12V30M71 41V56M71 36H89M100 36H112" stroke="#315d94" stroke-width="2" fill="none"/><path d="M39 34H28Q28 45 39 45M18 49V60Q29 60 29 49M71 30H82Q82 41 71 41M51 56V67Q62 67 62 56" fill="none" stroke="#7195c4" stroke-width="1"/><path d="M12 12H30M77 12H101M15 81H32M75 81H92" stroke="#9bdefb" stroke-width="3.3"/></svg></div><div><b>3 квартиры до 14 млн ₽</b><span>Цены, планировки, этажи</span><strong>Сохранить подборку ↓</strong></div></div></div>
    </a>
    <p>Цены и планировки можно сохранить и обсудить с семьёй.</p>
-   <div class="formatLinks"><a href="#media-demo-5" aria-haspopup="dialog">Макет в выдаче →</a><a href="#media-test-5" aria-haspopup="dialog">A/B-тест</a><a href="#media-study-5" aria-haspopup="dialog" aria-label="Открыть пример REA и источник">REA ↗</a></div>
+   <div class="formatLinks"><a href="#media-demo-5" aria-haspopup="dialog">Макет в выдаче →</a><a href="#media-study-5" aria-haspopup="dialog" aria-label="Открыть пример REA и источник">REA ↗</a></div>
   </article><article class="proposal" id="adDemo3" aria-labelledby="format3">
    <div class="hypTitle"><small>03</small><h3 id="format3">Видео внутри баннера</h3></div>
    <a class="adFrame" href="#media-demo-4" aria-haspopup="dialog" aria-label="Открыть макет в выдаче Циана. Видео внутри баннера">
@@ -1750,7 +1698,7 @@ main{overflow:clip}
     <div class="previewScene"><div class="clipPoster"><svg viewBox="0 0 118 90" aria-hidden="true"><path d="M7 15H47V6H110V82H7Z" stroke="#215598" stroke-width="3.1" fill="#fafcff"/><path d="M10 19h14v21H10z M85 9h20v11H85z M10 65h30v14H10z M83 57h22v12H83z" stroke="#99b8da" fill="#dbeafe" stroke-width=".8"/><path d="M44 15V32M44 43V82M7 45H23M34 45H60M71 45H109M74 6V23M74 34V45M69 45V82" stroke="#315d94" stroke-width="2" fill="none"/><path d="M44 32H33Q33 43 44 43M23 45V56Q34 56 34 45M74 23H85Q85 34 74 34" fill="none" stroke="#7195c4" stroke-width="1"/><path d="M13 82H35M77 82H103M110 27V39M81 6H103" stroke="#9bdefb" stroke-width="3.3"/></svg><div><b>Обзор квартиры</b><span>2-комнатная · 51,6 м²</span><strong>▶　Смотреть · 0:12</strong></div></div></div>
    </a>
    <p>Покупатель может посмотреть планировку прямо в выдаче.</p>
-   <div class="formatLinks"><a href="#media-demo-4" aria-haspopup="dialog">Макет в выдаче →</a><a href="#media-test-4" aria-haspopup="dialog">A/B-тест</a><a href="#media-study-4" aria-haspopup="dialog" aria-label="Открыть пример REA и источник">REA ↗</a></div>
+   <div class="formatLinks"><a href="#media-demo-4" aria-haspopup="dialog">Макет в выдаче →</a><a href="#media-study-4" aria-haspopup="dialog" aria-label="Открыть пример REA и источник">REA ↗</a></div>
   </article><article class="proposal" id="adDemo1" aria-labelledby="format1">
    <div class="hypTitle"><small>04</small><h3 id="format1">Запись на просмотр</h3></div>
    <a class="adFrame" href="#media-demo-2" aria-haspopup="dialog" aria-label="Открыть макет в выдаче Циана. Запись на просмотр">
@@ -1758,7 +1706,7 @@ main{overflow:clip}
     <div class="previewScene"><div class="visit"><svg viewBox="0 0 118 90" aria-hidden="true"><path d="M7 15H47V6H110V82H7Z" stroke="#215598" stroke-width="3.1" fill="#fafcff"/><path d="M10 19h14v21H10z M85 9h20v11H85z M10 65h30v14H10z M83 57h22v12H83z" stroke="#99b8da" fill="#dbeafe" stroke-width=".8"/><path d="M44 15V32M44 43V82M7 45H23M34 45H60M71 45H109M74 6V23M74 34V45M69 45V82" stroke="#315d94" stroke-width="2" fill="none"/><path d="M44 32H33Q33 43 44 43M23 45V56Q34 56 34 45M74 23H85Q85 34 74 34" fill="none" stroke="#7195c4" stroke-width="1"/><path d="M13 82H35M77 82H103M110 27V39M81 6H103" stroke="#9bdefb" stroke-width="3.3"/></svg><div><b>Просмотр завтра</b><div class="times"><span>12:00</span><span>14:30</span><span>18:00</span></div><strong>Выбрать время</strong></div></div></div>
    </a>
    <p>Прямо в рекламе можно выбрать время визита к застройщику.</p>
-   <div class="formatLinks"><a href="#media-demo-2" aria-haspopup="dialog">Макет в выдаче →</a><a href="#media-test-2" aria-haspopup="dialog">A/B-тест</a><a href="#media-study-2" aria-haspopup="dialog" aria-label="Открыть пример REA и источник">REA ↗</a></div>
+   <div class="formatLinks"><a href="#media-demo-2" aria-haspopup="dialog">Макет в выдаче →</a><a href="#media-study-2" aria-haspopup="dialog" aria-label="Открыть пример REA и источник">REA ↗</a></div>
   </article><article class="proposal" id="adDemo2" aria-labelledby="format2">
    <div class="hypTitle"><small>05</small><h3 id="format2">Боковой баннер</h3></div>
    <a class="adFrame" href="#media-demo-3" aria-haspopup="dialog" aria-label="Открыть макет в выдаче Циана. Боковой баннер">
@@ -1766,7 +1714,7 @@ main{overflow:clip}
     <div class="previewScene"><div class="sideExample"><div class="listGhost"><i></i><i></i><i></i></div><div class="anchored"><svg viewBox="0 0 118 90" aria-hidden="true"><path d="M6 12H112V55H96V81H6Z" stroke="#215598" stroke-width="3.1" fill="#fafcff"/><path d="M10 16h24v13H10z M43 15h13v23H43z M77 17h30v12H77z M10 62h20v15H10z M73 60h19v12H73z" stroke="#99b8da" fill="#dbeafe" stroke-width=".8"/><path d="M39 12V34M39 45V81M6 49H18M29 49H39M39 56H51M62 56H96M69 81V56M71 12V30M71 41V56M71 36H89M100 36H112" stroke="#315d94" stroke-width="2" fill="none"/><path d="M39 34H28Q28 45 39 45M18 49V60Q29 60 29 49M71 30H82Q82 41 71 41M51 56V67Q62 67 62 56" fill="none" stroke="#7195c4" stroke-width="1"/><path d="M12 12H30M77 12H101M15 81H32M75 81H92" stroke="#9bdefb" stroke-width="3.3"/></svg><b>От 12,4 млн ₽</b><span>Смотреть ЖК →</span></div></div></div>
    </a>
    <p>На большом экране баннер остаётся на виду при прокрутке.</p>
-   <div class="formatLinks"><a href="#media-demo-3" aria-haspopup="dialog">Макет в выдаче →</a><a href="#media-test-3" aria-haspopup="dialog">A/B-тест</a><a href="#media-study-3" aria-haspopup="dialog" aria-label="Открыть пример SeLoger и источник">SeLoger ↗</a></div>
+   <div class="formatLinks"><a href="#media-demo-3" aria-haspopup="dialog">Макет в выдаче →</a><a href="#media-study-3" aria-haspopup="dialog" aria-label="Открыть пример SeLoger и источник">SeLoger ↗</a></div>
   </article><article class="proposal" id="adDemo7" aria-labelledby="format7">
    <div class="hypTitle"><small>06</small><h3 id="format7">ЖК в общей выдаче</h3></div>
    <a class="adFrame" href="#media-demo-8" aria-haspopup="dialog" aria-label="Открыть макет в выдаче Циана. ЖК в общей выдаче">
@@ -1774,13 +1722,13 @@ main{overflow:clip}
     <div class="previewScene"><div class="mixedMini"><div><i></i>Вторичка · 52,6 м² <b>12,85 млн ₽</b></div><div><svg viewBox="0 0 118 90" aria-hidden="true"><path d="M7 15H47V6H110V82H7Z" stroke="#215598" stroke-width="3.1" fill="#fafcff"/><path d="M10 19h14v21H10z M85 9h20v11H85z M10 65h30v14H10z M83 57h22v12H83z" stroke="#99b8da" fill="#dbeafe" stroke-width=".8"/><path d="M44 15V32M44 43V82M7 45H23M34 45H60M71 45H109M74 6V23M74 34V45M69 45V82" stroke="#315d94" stroke-width="2" fill="none"/><path d="M44 32H33Q33 43 44 43M23 45V56Q34 56 34 45M74 23H85Q85 34 74 34" fill="none" stroke="#7195c4" stroke-width="1"/><path d="M13 82H35M77 82H103M110 27V39M81 6H103" stroke="#9bdefb" stroke-width="3.3"/></svg><span>Дом сдан · 51,6 м²</span><b>13,1 млн ₽</b></div><div><i></i>Вторичка · 55,1 м² <b>13,75 млн ₽</b></div></div></div>
    </a>
    <p>Рядом со вторичкой покажем квартиру от застройщика в сданном доме.</p>
-   <div class="formatLinks"><a href="#media-demo-8" aria-haspopup="dialog">Макет в выдаче →</a><a href="#media-test-8" aria-haspopup="dialog">A/B-тест</a><a href="#media-study-8" aria-haspopup="dialog" aria-label="Открыть пример Zillow и источник">Zillow ↗</a></div>
+   <div class="formatLinks"><a href="#media-demo-8" aria-haspopup="dialog">Макет в выдаче →</a><a href="#media-study-8" aria-haspopup="dialog" aria-label="Открыть пример Zillow и источник">Zillow ↗</a></div>
   </article></div>
 </div></section>
 <dialog id="mediaLab" aria-labelledby="labName">
   <header class="labHeader">
    <div class="labTop"><span id="labName">Медийная реклама</span><div class="labPicker" aria-label="Выбор гипотезы" role="group"><button data-idea="0" type="button" aria-pressed="false"><span>01 &nbsp;</span>Карусель</button><button data-idea="4" type="button" aria-pressed="false"><span>02 &nbsp;</span>Подборка</button><button data-idea="3" type="button" aria-pressed="false"><span>03 &nbsp;</span>Видео</button><button data-idea="1" type="button" aria-pressed="false"><span>04 &nbsp;</span>Запись</button><button data-idea="2" type="button" aria-pressed="false"><span>05 &nbsp;</span>Сбоку</button><button data-idea="7" type="button" aria-pressed="false"><span>06 &nbsp;</span>Общая выдача</button></div><button id="closeLab" aria-label="Закрыть">×</button></div>
-   <nav class="labNav" aria-label="Материалы к гипотезе"><a data-view="demo" href="#media-demo-1">Макет выдачи</a><a data-view="test" href="#media-test-1">Как устроен эксперимент</a><a data-view="study" href="#media-study-1">Пример</a></nav>
+   <nav class="labNav" aria-label="Материалы к гипотезе"><a data-view="demo" href="#media-demo-1">Макет выдачи</a><a data-view="study" href="#media-study-1">Пример</a></nav>
   </header>
   <div class="labContents">
  <div id="labDemo" hidden>
@@ -1861,141 +1809,12 @@ main{overflow:clip}
    </div>
   </div>
   <div id="demoHint" aria-live="polite"></div>
- </div><article id="experiment0" class="labTest" hidden>
-   <div class="labKicker">Гипотеза 01 &nbsp; / &nbsp; Ожидаемый эффект</div>
-   <h3>Если в том же блоке показать квартиры под запрос, покупатели чаще перейдут к подходящему варианту. Ожидаю роста выручки с места.</h3>
-   <div class="labWhy"><b>Почему проверяю</b> Покупатель сразу видит, что подходит по цене и площади. Использую действующий блок и данные о свободных квартирах.</div>
-   <div class="labAB"><div><strong>А</strong><div><b>Контроль</b><p>Текстово-графический блок ЖК с одним фото и переходом в карточку. Цена перехода одинакова в обеих группах.</p></div></div><div><strong>Б</strong><div><b>Тест</b><p>Тот же блок с подборкой из актуальных планировок и цен. Оплачивается только переход к квартире. Листание бесплатно.</p></div></div></div>
-   <div class="labMetric"><small>Главная метрика</small><h4>Выручка на 1 000 доступных показов ↑</h4>
-   <p>1 000 × выручка блока за 14 дней / все возможности показа за эти 14 дней</p><p>Считаю и незаполненные места. Сравню результат между группами в рублях. Отдельно проверяю клики и долю целевых обращений после перехода.</p></div>
-   <div class="labRules"><div><b>Что не должно ухудшиться</b><p>Стоимость уникального целевого обращения для застройщика, обращения по всем ЖК на пользователя и доля квартир с устаревшей ценой.</p></div><div><b>Как приму решение</b><p>Расширю пилот, если выросла отдача места и сохранилась экономика застройщика. При исчерпанном бюджете проверю, купит ли он дополнительный объём.</p></div></div>
-   <details class="protocol"><summary>Кого включаем и как считаем эффект</summary>
-   <h4>Аудитория</h4><p>Люди, которые ищут двухкомнатную квартиру в Москве. До распределения в группу проверяю, что у ЖК есть минимум три доступные квартиры в бюджете покупателя.</p>
-   <h4>Как исключу разницу между группами</h4>
-   <p>При первой подходящей возможности показа случайно распределю пользователей 50/50 внутри каждого сегмента и закреплю группу за пользователем. Контролирую различия по ЖК, городу и устройству. Запуски идут одновременно. Ставки, лимит частоты и другие размещения одинаковы. Разделю бюджеты между группами, чтобы одна не потратила деньги другой.</p>
-   <h4>Размер выборки и срок</h4><p>До старта оценю разброс метрики на исторических данных и зафиксирую минимальную прибавку, при которой окупятся разработка и обслуживание. Для расчёта выборки предлагаю мощность 80% и уровень значимости 5%. Набор идёт полными неделями до заранее рассчитанного объёма. Дожидаюсь конца окна наблюдения у последнего участника.</p>
-   <h4>Правило решения</h4><p>Эффект = метрика Б − метрика А. Рассчитаю 95%-й доверительный интервал, повторно выбирая пользователей целиком. Для запуска нижняя граница должна превысить порог окупаемости, а изменения защитных метрик остаться в заранее согласованных пределах. При неопределённом результате масштабирование откладываю.</p>
-   <h4>Как проверю деньги</h4><p>В платном пилоте сверю повторные закупки и общий бюджет рекламодателя на Циане с сопоставимой группой без нового предложения. Из прироста выручки вычту дополнительные затраты. Перераспределение внутри уже учтённой выручки повторно не вычитаю. Один контакт учитываю один раз.</p>
-   </details>
-   <div class="labBasis"><a target="_blank" rel="noopener" href="https://customer.realestate.com.au/developer/native-advertising/">REA · Native Carousel ↗</a> &nbsp; REA предлагает карусель изображений. Подбор квартир по фильтрам и актуальные цены — предложение для Циана. &nbsp; <a href="#media-study-1">Данные и ограничения ↗</a></div>
-  </article><article id="experiment1" class="labTest" hidden>
-   <div class="labKicker">Гипотеза 04 &nbsp; / &nbsp; Ожидаемый эффект</div>
-   <h3>Если дать выбрать время прямо в баннере, больше покупателей дойдут до просмотра квартиры при том же бюджете.</h3>
-   <div class="labWhy"><b>Почему проверяю</b> Покупатель уже изучил ЖК. Повторный переход на сайт и поиск формы могут помешать договориться о встрече.</div>
-   <div class="labAB"><div><strong>А</strong><div><b>Контроль</b><p>Баннер ведёт на страницу ЖК с выбором времени просмотра.</p></div></div><div><strong>Б</strong><div><b>Тест</b><p>Те же свободные часы доступны в самом баннере. Бюджет и условия показа те же. Повторное обращение отдельно не оплачивается.</p></div></div></div>
-   <div class="labMetric"><small>Главная метрика</small><h4>Покупатели, пришедшие на просмотр, на 1 000 пользователей ↑</h4>
-   <p>1 000 × уникальные посетители офиса или объекта за 30 дней / все пользователи группы</p><p>Считаю только подтверждённые в CRM визиты по этому ЖК из всех каналов. Один человек учитывается один раз. В знаменателе остаются и те, кто не нажал на баннер.</p></div>
-   <div class="labRules"><div><b>Что не должно ухудшиться</b><p>Расходы на один состоявшийся визит, доля неявок, выручка Циана на пользователя и число обращений по другим объектам.</p></div><div><b>Как приму решение</b><p>Заменю баннер для этого сегмента, если выросли фактические визиты при сопоставимых расходах. Если выросли только записи, изучу причины неявок.</p></div></div>
-   <details class="protocol"><summary>Кого включаем и как считаем эффект</summary>
-   <h4>Аудитория</h4><p>Вернувшиеся в выдачу посетители карточки ЖК за последние 14 дней без действующей записи. В пилоте участвуют ЖК со свободным временем для записи и подтверждением визита в CRM.</p>
-   <h4>Как исключу разницу между группами</h4>
-   <p>При первой подходящей возможности показа случайно распределю пользователей 50/50 внутри каждого сегмента и закреплю группу за пользователем. Контролирую различия по ЖК, городу и устройству. Запуски идут одновременно. Ставки, лимит частоты и другие размещения одинаковы. Разделю бюджеты между группами, чтобы одна не потратила деньги другой.</p>
-   <h4>Размер выборки и срок</h4><p>До старта оценю разброс метрики на исторических данных и зафиксирую минимальную прибавку, при которой окупятся разработка и обслуживание. Для расчёта выборки предлагаю мощность 80% и уровень значимости 5%. Набор идёт полными неделями до заранее рассчитанного объёма. Дожидаюсь конца окна наблюдения у последнего участника.</p>
-   <h4>Правило решения</h4><p>Эффект = метрика Б − метрика А. Рассчитаю 95%-й доверительный интервал, повторно выбирая пользователей целиком. Для запуска нижняя граница должна превысить порог окупаемости, а изменения защитных метрик остаться в заранее согласованных пределах. При неопределённом результате масштабирование откладываю.</p>
-   <h4>Как проверю деньги</h4><p>В платном пилоте сверю повторные закупки и общий бюджет рекламодателя на Циане с сопоставимой группой без нового предложения. Из прироста выручки вычту дополнительные затраты. Перераспределение внутри уже учтённой выручки повторно не вычитаю. Один контакт учитываю один раз.</p>
-   </details>
-   <div class="labBasis"><a target="_blank" rel="noopener" href="https://customer.realestate.com.au/developer/native-advertising/">REA · Native Ad with Lead Form ↗</a> &nbsp; REA собирает заявки внутри рекламы. Выбор доступного времени и проверку визита в CRM предлагаю для Циана. &nbsp; <a href="#media-study-2">Данные и ограничения ↗</a></div>
-  </article><article id="experiment2" class="labTest" hidden>
-   <div class="labKicker">Гипотеза 05 &nbsp; / &nbsp; Ожидаемый эффект</div>
-   <h3>Если на широких экранах закрепить баннер рядом с выдачей, Циан сможет принять дополнительные заказы без потери обращений по объявлениям.</h3>
-   <div class="labWhy"><b>Почему проверяю</b> В отдельных районах места могут быть распроданы, а заявки застройщиков на размещение остаются без показов.</div>
-   <div class="labAB"><div><strong>А</strong><div><b>Контроль</b><p>Выдача без дополнительного места. Обычная реклама продолжает работать.</p></div></div><div><strong>Б</strong><div><b>Тест</b><p>Та же выдача с одним платным баннером в свободном правом поле и ограничением частоты. Баннер остаётся при прокрутке.</p></div></div></div>
-   <div class="labMetric"><small>Главная метрика</small><h4>Суммарная рекламная выручка на 1 000 пользователей ↑</h4>
-   <p>1 000 × выручка всех рекламных мест группы за 28 дней / все пользователи группы</p><p>Сравниваю группы в рублях. Перенос денег между местами уже учтён в суммарной выручке. Отдельно сверю договоры, чтобы найти переносы из других продуктов или будущих периодов.</p></div>
-   <div class="labRules"><div><b>Что не должно ухудшиться</b><p>Обращения на пользователя по обычным объявлениям, доля уходов из поиска, скорость загрузки и жалобы на рекламу.</p></div><div><b>Как приму решение</b><p>Открою место только при дополнительной марже и сохранении качества поиска. Если весь доход пришёл из старых бюджетов, уберу баннер.</p></div></div>
-   <details class="protocol"><summary>Кого включаем и как считаем эффект</summary>
-   <h4>Аудитория</h4><p>Только десктоп и районы с подтверждёнными отказами из-за дефицита мест. До запуска получу отдельные заказы от рекламодателей на дополнительный охват.</p>
-   <h4>Как исключу разницу между группами</h4>
-   <p>При первой подходящей возможности показа случайно распределю пользователей 50/50 внутри каждого сегмента и закреплю группу за пользователем. Контролирую различия по ЖК, городу и устройству. Запуски идут одновременно. Ставки, лимит частоты и другие размещения одинаковы. Разделю бюджеты между группами, чтобы одна не потратила деньги другой.</p>
-   <h4>Размер выборки и срок</h4><p>До старта оценю разброс метрики на исторических данных и зафиксирую минимальную прибавку, при которой окупятся разработка и обслуживание. Для расчёта выборки предлагаю мощность 80% и уровень значимости 5%. Набор идёт полными неделями до заранее рассчитанного объёма. Дожидаюсь конца окна наблюдения у последнего участника.</p>
-   <h4>Правило решения</h4><p>Эффект = метрика Б − метрика А. Рассчитаю 95%-й доверительный интервал, повторно выбирая пользователей целиком. Для запуска нижняя граница должна превысить порог окупаемости, а изменения защитных метрик остаться в заранее согласованных пределах. При неопределённом результате масштабирование откладываю.</p>
-   <h4>Как проверю деньги</h4><p>В платном пилоте сверю повторные закупки и общий бюджет рекламодателя на Циане с сопоставимой группой без нового предложения. Из прироста выручки вычту дополнительные затраты. Перераспределение внутри уже учтённой выручки повторно не вычитаю. Один контакт учитываю один раз.</p>
-   </details>
-   <div class="labBasis"><a target="_blank" rel="noopener" href="https://pro.seloger.com/produits/offre-display">SeLoger · Pavé ↗</a> &nbsp; У SeLoger баннер остаётся видимым при прокрутке. Размещение справа и отбор по дефициту показов — гипотеза для Циана. &nbsp; <a href="#media-study-3">Данные и ограничения ↗</a></div>
-  </article><article id="experiment3" class="labTest" hidden>
-   <div class="labKicker">Гипотеза 03 &nbsp; / &nbsp; Ожидаемый эффект</div>
-   <h3>Если в рекламном блоке дать посмотреть планировку за 12 секунд, больше покупателей обратятся по подходящей квартире.</h3>
-   <div class="labWhy"><b>Почему проверяю</b> Статичная схема требует времени на чтение. В коротком обзоре можно показать расположение комнат ещё до перехода к объекту.</div>
-   <div class="labAB"><div><strong>А</strong><div><b>Контроль</b><p>Неподвижная планировка в рекламном блоке с ценой и переходом в карточку.</p></div></div><div><strong>Б</strong><div><b>Тест</b><p>Тот же первый кадр. По нажатию запускается короткий обзор без звука. Просмотр ролика не считается платным кликом.</p></div></div></div>
-   <div class="labMetric"><small>Главная метрика</small><h4>Целевые обращения на 1 000 пользователей ↑</h4>
-   <p>1 000 × пользователи с целевым обращением по ЖК за 14 дней / все пользователи группы</p><p>Сверю обращения с CRM и объединю повторы по одному ЖК. Считаю всех участников, в том числе тех, кто не включил ролик. Запуски и досмотры помогут понять механизм эффекта.</p></div>
-   <div class="labRules"><div><b>Что не должно ухудшиться</b><p>Скорость загрузки, доля уходов, число обращений по другим объектам и выручка с места после затрат на видео.</p></div><div><b>Как приму решение</b><p>Расширю пилот, если выросли целевые обращения и дополнительная выручка покроет производство и показ видео. Одних досмотров для этого недостаточно.</p></div></div>
-   <details class="protocol"><summary>Кого включаем и как считаем эффект</summary>
-   <h4>Аудитория</h4><p>Посетители выдачи с подходящими параметрами квартиры. Включаю только ЖК с одинаковыми ценами и доступными квартирами в обеих версиях. Длительность ролика — допущение для пилота.</p>
-   <h4>Как исключу разницу между группами</h4>
-   <p>При первой подходящей возможности показа случайно распределю пользователей 50/50 внутри каждого сегмента и закреплю группу за пользователем. Контролирую различия по ЖК, городу и устройству. Запуски идут одновременно. Ставки, лимит частоты и другие размещения одинаковы. Разделю бюджеты между группами, чтобы одна не потратила деньги другой.</p>
-   <h4>Размер выборки и срок</h4><p>До старта оценю разброс метрики на исторических данных и зафиксирую минимальную прибавку, при которой окупятся разработка и обслуживание. Для расчёта выборки предлагаю мощность 80% и уровень значимости 5%. Набор идёт полными неделями до заранее рассчитанного объёма. Дожидаюсь конца окна наблюдения у последнего участника.</p>
-   <h4>Правило решения</h4><p>Эффект = метрика Б − метрика А. Рассчитаю 95%-й доверительный интервал, повторно выбирая пользователей целиком. Для запуска нижняя граница должна превысить порог окупаемости, а изменения защитных метрик остаться в заранее согласованных пределах. При неопределённом результате масштабирование откладываю.</p>
-   <h4>Как проверю деньги</h4><p>В платном пилоте сверю повторные закупки и общий бюджет рекламодателя на Циане с сопоставимой группой без нового предложения. Из прироста выручки вычту дополнительные затраты. Перераспределение внутри уже учтённой выручки повторно не вычитаю. Один контакт учитываю один раз.</p>
-   </details>
-   <div class="labBasis"><a target="_blank" rel="noopener" href="https://customer.realestate.com.au/developer/native-advertising/">REA · Native Video ↗</a> &nbsp; REA предлагает нативную видеорекламу. Для Циана проверяю платный блок с обзором в поиске. Видео в обычных объявлениях уже доступно. &nbsp; <a href="#media-study-4">Данные и ограничения ↗</a></div>
-  </article><article id="experiment4" class="labTest" hidden>
-   <div class="labKicker">Гипотеза 02 &nbsp; / &nbsp; Ожидаемый эффект</div>
-   <h3>Если в рекламе можно сохранить квартиры с ценами и планировками, больше покупателей обратятся по ЖК в течение месяца.</h3>
-   <div class="labWhy"><b>Почему проверяю</b> Покупателю бывает нужно сравнить несколько вариантов с семьёй до первого звонка. Материалы можно получить без ввода телефона.</div>
-   <div class="labAB"><div><strong>А</strong><div><b>Контроль</b><p>Баннер показывает тот же ЖК, цену и переход к квартирам. Подборку сохранить нельзя.</p></div></div><div><strong>Б</strong><div><b>Тест</b><p>В этом же баннере есть дополнительная кнопка для сохранения подборки с планировками, этажами и ценами. За скачивание не списываем деньги.</p></div></div></div>
-   <div class="labMetric"><small>Главная метрика</small><h4>Покупатели с целевым обращением на 1 000 пользователей ↑</h4>
-   <p>1 000 × пользователи с целевым обращением по ЖК за 30 дней / все пользователи группы</p><p>Сверю контакты с CRM застройщика, исключу повторы и спам. Скачивания и возвраты в карточку покажут путь покупателя. В главную метрику входят только обращения.</p></div>
-   <div class="labRules"><div><b>Что не должно ухудшиться</b><p>Цена обращения, доход с рекламного места, ошибки в ценах и доля пользователей, связавшихся с продавцами других квартир.</p></div><div><b>Как приму решение</b><p>Расширю пилот, если выросли обращения и клиент готов оплатить следующий запуск. Если скачивания заменили звонки без роста обращений, остановлю тест.</p></div></div>
-   <details class="protocol"><summary>Кого включаем и как считаем эффект</summary>
-   <h4>Аудитория</h4><p>Пользователи, которые ищут квартиру в заданном бюджете. Включу только проекты с актуальным остатком, ценами и минимум тремя подходящими планировками.</p>
-   <h4>Как исключу разницу между группами</h4>
-   <p>При первой подходящей возможности показа случайно распределю пользователей 50/50 внутри каждого сегмента и закреплю группу за пользователем. Контролирую различия по ЖК, городу и устройству. Запуски идут одновременно. Ставки, лимит частоты и другие размещения одинаковы. Разделю бюджеты между группами, чтобы одна не потратила деньги другой.</p>
-   <h4>Размер выборки и срок</h4><p>До старта оценю разброс метрики на исторических данных и зафиксирую минимальную прибавку, при которой окупятся разработка и обслуживание. Для расчёта выборки предлагаю мощность 80% и уровень значимости 5%. Набор идёт полными неделями до заранее рассчитанного объёма. Дожидаюсь конца окна наблюдения у последнего участника.</p>
-   <h4>Правило решения</h4><p>Эффект = метрика Б − метрика А. Рассчитаю 95%-й доверительный интервал, повторно выбирая пользователей целиком. Для запуска нижняя граница должна превысить порог окупаемости, а изменения защитных метрик остаться в заранее согласованных пределах. При неопределённом результате масштабирование откладываю.</p>
-   <h4>Как проверю деньги</h4><p>В платном пилоте сверю повторные закупки и общий бюджет рекламодателя на Циане с сопоставимой группой без нового предложения. Из прироста выручки вычту дополнительные затраты. Перераспределение внутри уже учтённой выручки повторно не вычитаю. Один контакт учитываю один раз.</p>
-   </details>
-   <div class="labBasis"><a class="sourceDirect" href="https://customer.realestate.com.au/new-homes/project-profile/" target="_blank" rel="noopener noreferrer">REA · Document Downloads ↗</a> &nbsp; REA приводит данные по карточкам с материалами для скачивания. В тесте проверю добавление подборки в сам рекламный блок. &nbsp; <a href="#media-study-5">Данные и ограничения ↗</a></div>
-  </article><article id="experiment5" class="labTest" hidden>
-   <div class="labKicker">Циан.Аудитория &nbsp; / &nbsp; Ожидаемый эффект</div>
-   <h3>Если покупатель оставит заявку прямо во внешней рекламе, стоимость подтверждённого визита в офис продаж снизится.</h3>
-   <div class="labWhy"><b>Почему проверяю</b> Часть покупателей может уходить при загрузке сайта застройщика. Слишком простая форма может привести и больше случайных обращений.</div>
-   <div class="labAB"><div><strong>А</strong><div><b>Контроль</b><p>Клик ведёт на сайт ЖК, где покупатель заполняет форму обратной связи.</p></div></div><div><strong>Б</strong><div><b>Тест</b><p>То же предложение с теми же полями открывает форму на внешней площадке. Обработка обращений в обоих вариантах одинаковая.</p></div></div></div>
-   <div class="labMetric"><small>Главная метрика</small><h4>Стоимость подтверждённого визита ↓</h4>
-   <p>Расходы на кампанию / уникальные покупатели, пришедшие в офис продаж за 30 дней</p><p>В CRM сверю визиты с группами теста. При нуле визитов вывод об экономии не делаю. Отдельно проверю стоимость заявки и долю заявок, дошедших до визита.</p></div>
-   <div class="labRules"><div><b>Что не должно ухудшиться</b><p>Доля спама, стоимость обработки обращения, число реальных визитов, маржа после оплаты внешних показов и обработки заявок.</p></div><div><b>Как приму решение</b><p>Расширю пилот при снижении цены визита и сохранении маржи. Откажусь от запуска, если заявка дешевеет только за счёт некачественных контактов.</p></div></div>
-   <details class="protocol"><summary>Кого включаем и как считаем эффект</summary>
-   <h4>Аудитория</h4><p>Один внешний рекламный партнёр с поддержкой форм и раздельных аудиторий. Действующие клиенты и уже записанные покупатели исключаются до распределения. Передача заявки только с согласия покупателя.</p>
-   <h4>Как исключу разницу между группами</h4>
-   <p>При первой подходящей возможности показа случайно распределю пользователей 50/50 внутри каждого сегмента и закреплю группу за пользователем. Контролирую различия по ЖК, городу и устройству. Запуски идут одновременно. Ставки, лимит частоты и другие размещения одинаковы. Разделю бюджеты между группами, чтобы одна не потратила деньги другой.</p>
-   <h4>Размер выборки и срок</h4><p>До старта оценю разброс метрики на исторических данных и зафиксирую минимальную прибавку, при которой окупятся разработка и обслуживание. Для расчёта выборки предлагаю мощность 80% и уровень значимости 5%. Набор идёт полными неделями до заранее рассчитанного объёма. Дожидаюсь конца окна наблюдения у последнего участника.</p>
-   <h4>Правило решения</h4><p>Эффект = метрика А − метрика Б для снижения стоимости. Рассчитаю 95%-й доверительный интервал, повторно выбирая пользователей целиком. Для запуска нижняя граница должна превысить порог окупаемости, а изменения защитных метрик остаться в заранее согласованных пределах. При неопределённом результате масштабирование откладываю.</p>
-   <h4>Как проверю деньги</h4><p>В платном пилоте сверю повторные закупки и общий бюджет рекламодателя на Циане с сопоставимой группой без нового предложения. Из прироста выручки вычту дополнительные затраты. Перераспределение внутри уже учтённой выручки повторно не вычитаю. Один контакт учитываю один раз.</p>
-   </details>
-   <div class="labBasis"><a class="sourceDirect" href="https://customer.realestate.com.au/developer/audience-extension/" target="_blank" rel="noopener noreferrer">REA · Social Extension Lead Ads ↗</a> &nbsp; В источнике сравниваются две версии формы. В пилоте проверю встроенную форму против перехода на сайт. &nbsp; <a href="#media-study-6">Данные и ограничения ↗</a></div>
-  </article><article id="experiment7" class="labTest" hidden>
-   <div class="labKicker">Гипотеза 06 &nbsp; / &nbsp; Ожидаемый эффект</div>
-   <h3>Если в общей выдаче показать готовую квартиру от застройщика в том же бюджете и районе, больше покупателей свяжутся с продавцом жилья.</h3>
-   <div class="labWhy"><b>Почему проверяю</b> Когда покупателю важно быстро переехать, ему может подойти квартира в уже сданном доме. До пилота уточню у застройщиков, готовы ли они доплачивать за новых покупателей из смешанного поиска.</div>
-   <div class="labAB"><div><strong>А</strong><div><b>Контроль</b><p>Текущая выдача с обычным баннером ЖК. Порядок объявлений сохраняется.</p></div></div><div><strong>Б</strong><div><b>Тест</b><p>На месте баннера — квартира в сданном доме по фильтрам покупателя. В рекламе видны цена, срок передачи ключей и предложение сравнить с готовыми квартирами.</p></div></div></div>
-   <div class="labMetric"><small>Главная метрика</small><h4>Покупатели с целевым обращением по любому объекту на 1 000 пользователей ↑</h4>
-   <p>1 000 × пользователи хотя бы с одним целевым обращением за 14 дней / все пользователи группы</p><p>Считаю покупателя один раз независимо от числа обращений. Отдельно проверю результат застройщика, остальных продавцов и выручку от рекламы на пользователя.</p></div>
-   <div class="labRules"><div><b>Что не должно ухудшиться</b><p>Контакты по вторичному жилью, жалобы на несоответствие фильтрам, выручка на пользователя и стоимость обращения для застройщика.</p></div><div><b>Как приму решение</b><p>Расширю пилот, если выросло общее число покупателей с обращением на тысячу пользователей, застройщик готов продлить кампанию и остальные продавцы не теряют контакты.</p></div></div>
-   <details class="protocol"><summary>Кого включаем и как считаем эффект</summary>
-   <h4>Аудитория</h4><p>Покупатели без фильтра по типу рынка, которые смотрели готовое жильё. Учитываю район, число комнат и цену. Исключаю тех, кто выбрал только вторичное жильё. В тесте участвуют квартиры в сданных домах с подтверждёнными сроками выдачи ключей.</p>
-   <h4>Как исключу разницу между группами</h4>
-   <p>При первой подходящей возможности показа случайно распределю пользователей 50/50 внутри каждого сегмента и закреплю группу за пользователем. Контролирую различия по ЖК, городу и устройству. Запуски идут одновременно. Ставки, лимит частоты и другие размещения одинаковы. Разделю бюджеты между группами, чтобы одна не потратила деньги другой.</p>
-   <h4>Размер выборки и срок</h4><p>До старта оценю разброс метрики на исторических данных и зафиксирую минимальную прибавку, при которой окупятся разработка и обслуживание. Для расчёта выборки предлагаю мощность 80% и уровень значимости 5%. Набор идёт полными неделями до заранее рассчитанного объёма. Дожидаюсь конца окна наблюдения у последнего участника.</p>
-   <h4>Правило решения</h4><p>Эффект = метрика Б − метрика А. Рассчитаю 95%-й доверительный интервал, повторно выбирая пользователей целиком. Для запуска нижняя граница должна превысить порог окупаемости, а изменения защитных метрик остаться в заранее согласованных пределах. При неопределённом результате масштабирование откладываю.</p>
-   <h4>Как проверю деньги</h4><p>В платном пилоте сверю повторные закупки и общий бюджет рекламодателя на Циане с сопоставимой группой без нового предложения. Из прироста выручки вычту дополнительные затраты. Перераспределение внутри уже учтённой выручки повторно не вычитаю. Один контакт учитываю один раз.</p>
-   </details>
-   <div class="labBasis"><a class="sourceDirect" href="https://www.zillow.com/new-construction-advertising/training/promoted-communities/" target="_blank" rel="noopener noreferrer">Zillow · Promoted Communities ↗</a> &nbsp; Zillow показывает новостройки рядом с готовыми объектами. Подбор в сданном доме с возможностью сравнения — гипотеза для Циана. &nbsp; <a href="#media-study-8">Данные и ограничения ↗</a></div>
-  </article><article id="labEvidence" hidden>
+ </div><article id="labEvidence" hidden>
    <div class="measured" data-measured="0" hidden>
   <div class="labKicker"><a class="sourceDirect" href="https://www.agentproducts.daft.ie/advertising-carousel" target="_blank" rel="noopener noreferrer">Первоисточник · Daft.ie ↗</a></div>
   <h3>Карусель в поиске</h3>
   <p>На Daft.ie можно пролистать от 5 до 10 изображений. В 2025 году на 1 000 показов приходилось в среднем два клика. Сравнения с обычным баннером нет.</p>
   <div class="oneTake"><b>Что проверю на Циане</b><p>Покажу квартиры по фильтрам покупателя. Проверю, как изменится выручка с места.</p></div>
- </div><div class="measured" data-measured="1" hidden>
-  <div class="labKicker"><a class="sourceDirect" href="https://customer.realestate.com.au/developer/native-advertising/" target="_blank" rel="noopener noreferrer">Первоисточник · REA ↗</a></div>
-  <h3>Форма в рекламе</h3>
-  <p>На realestate.com.au пользователь может оставить заявку внутри рекламы. Данных о записи на конкретное время нет.</p>
-  <div class="oneTake"><b>Что проверю на Циане</b><p>Предложу выбрать время просмотра и сверю с застройщиком, кто пришёл.</p></div>
- </div><div class="measured" data-measured="7" hidden>
-  <div class="labKicker"><a class="sourceDirect" href="https://www.zillow.com/new-construction-advertising/training/promoted-communities/" target="_blank" rel="noopener noreferrer">Первоисточник · Zillow ↗</a></div>
-  <h3>Новостройки рядом с готовым жильём</h3>
-  <p>Zillow показывает рекламу новостроек в поиске и на карте рядом со вторичным жильём. Данных о приросте обращений в источнике нет.</p>
-  <div class="oneTake"><b>Что проверю на Циане</b><p>Проверю готовые квартиры от застройщика в общем поиске. Учту обращения ко всем продавцам.</p></div>
  </div><div class="measured" data-measured="4" hidden>
   <div class="labKicker"><a class="sourceDirect" href="https://customer.realestate.com.au/new-homes/project-profile/" target="_blank" rel="noopener noreferrer">Первоисточник · REA ↗</a></div>
   <h3>Материалы для скачивания</h3>
@@ -2006,34 +1825,23 @@ main{overflow:clip}
   <h3>Видео в карточке ЖК</h3>
   <p>REA сообщает о росте числа обращений в среднем на 35,6% по карточкам ЖК с видео. Эффект рекламы в выдаче отдельно не измеряли.</p>
   <div class="oneTake"><b>Что проверю на Циане</b><p>Покажу видео планировки в баннере и проверю, растёт ли число целевых обращений.</p></div>
+ </div><div class="measured" data-measured="1" hidden>
+  <div class="labKicker"><a class="sourceDirect" href="https://customer.realestate.com.au/developer/native-advertising/" target="_blank" rel="noopener noreferrer">Первоисточник · REA ↗</a></div>
+  <h3>Форма в рекламе</h3>
+  <p>На realestate.com.au пользователь может оставить заявку внутри рекламы. Данных о записи на конкретное время нет.</p>
+  <div class="oneTake"><b>Что проверю на Циане</b><p>Предложу выбрать время просмотра и сверю с застройщиком, кто пришёл.</p></div>
  </div><div class="measured" data-measured="2" hidden>
   <div class="labKicker"><a class="sourceDirect" href="https://pro.seloger.com/produits/offre-display" target="_blank" rel="noopener noreferrer">Первоисточник · SeLoger ↗</a></div>
   <h3>Баннер при прокрутке</h3>
   <p>На SeLoger Neuf боковой баннер остаётся на экране, пока покупатель листает объявления. Результаты площадка не раскрывает.</p>
   <div class="oneTake"><b>Что проверю на Циане</b><p>Проверю этот вариант на компьютерах, если есть спрос на дополнительные показы.</p></div>
- </div><div class="measured" data-measured="5" hidden>
-  <div class="labKicker"><a class="sourceDirect" href="https://customer.realestate.com.au/developer/audience-extension/" target="_blank" rel="noopener noreferrer">Первоисточник · REA ↗</a></div>
-  <h3>Форма заявки во внешней рекламе</h3>
-  <p>В марте — июле 2025 года REA сравнивала две версии Social Extension Lead Ads. Заявка в новом формате обходилась на 33% дешевле, чем в прежнем.</p>
-  <div class="oneTake"><b>Что проверю на Циане</b><p>Обе версии содержали форму. Для «Циан.Аудитории» я предлагаю собственный тест формы против перехода на сайт. Сравню качество обращений и стоимость визита.</p></div>
- </div><div class="measured" data-measured="6" hidden>
-  <div class="labKicker"><a class="sourceDirect" href="https://business.zoopla.co.uk/persimmon-homes-signs-new-long-term-partnership-with-zoopla" target="_blank" rel="noopener noreferrer">Первоисточник · Zoopla ↗</a></div>
-  <h3>Продление договора с Persimmon</h3>
-  <p>Во втором полугодии 2025 года застройщик Persimmon получил на 46% больше качественных обращений, чем годом ранее. Партнёры продлили договор на три года. В пакет входили размещение ЖК, Gateway Ads и In-Search Ads.</p>
-  <div class="oneTake"><b>Что проверю на Циане</b><p>Результат относится ко всему сотрудничеству. Для решения о масштабировании проверю, увеличился ли общий бюджет при продлении с учётом скидок и переноса расходов.</p></div>
+ </div><div class="measured" data-measured="7" hidden>
+  <div class="labKicker"><a class="sourceDirect" href="https://www.zillow.com/new-construction-advertising/training/promoted-communities/" target="_blank" rel="noopener noreferrer">Первоисточник · Zillow ↗</a></div>
+  <h3>Новостройки рядом с готовым жильём</h3>
+  <p>Zillow показывает рекламу новостроек в поиске и на карте рядом со вторичным жильём. Данных о приросте обращений в источнике нет.</p>
+  <div class="oneTake"><b>Что проверю на Циане</b><p>Проверю готовые квартиры от застройщика в общем поиске. Учту обращения ко всем продавцам.</p></div>
  </div>
-   <div id="crossSell" hidden><div class="refBanner"><b>Как проверю продления</b>
-   <p>Среди сопоставимых застройщиков с договором на продление случайно предложу одной группе стандартный пакет, второй — тот же пакет с возможностью докупить проверенный формат. Базовые цены и условия скидок фиксирую заранее.</p>
-   <p>В течение одного цикла сравню выручку на каждого приглашённого клиента, включая отказы. Сверю общий бюджет и маржу по всем форматам. Критерий успеха — прирост после учёта скидок, переносов и затрат.</p></div></div>
-   <div id="outsideLinks" hidden><a href="#media-demo-6">Макет внешней формы →</a> &nbsp; <a href="#media-test-6">Как проверю стоимость визита ↗</a></div>
-  </article>
-  <article id="labOverview" hidden><div class="insightGrid">
-   <div><small>01</small><b>Помочь выбрать</b><p>Показать планировки и цены, дать посмотреть видео или сохранить подборку.</p></div>
-   <div><small>02</small><b>Упростить запись</b><p>Дать выбрать время в баннере и проверить, сколько покупателей дошли до просмотра.</p></div>
-   <div><small>03</small><b>Расширить охват</b><p>Проверить боковой баннер и рекламу готовых квартир от застройщика в общей выдаче.</p></div>
-  </div>
-  <div class="topicsHead"><b>Примеры по темам</b><span>35 площадок · 26 стран</span></div>
-  <details class="fieldGroup" name="case-topic"><summary>Реклама на площадке <b>9</b></summary><div class="fieldCase"><div><b>realestate.com.au (REA)</b><small>Австралия · 2021–2022</small></div><div>Project Profile + Onsite Display<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://customer.realestate.com.au/onsite-display-advertising/">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>Hemnet</b><small>Швеция · 2025</small></div><div>Когда медийная выручка падает<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.hemnetgroup.se/files/mfn/829de8ce-642f-4286-b129-9697ed025da0/hemnet-quarterly-report-q4-2025-eng.pdf#page=5">Источник 1 ↗</a> <a target="_blank" rel="noopener noreferrer" href="https://www.hemnetgroup.se/en/about-hemnet/our-products-and-services/">Источник 2 ↗</a></div></div></div><div class="fieldCase"><div><b>ZAP Imóveis, Viva Real и OLX Brasil</b><small>Бразилия · 2021</small></div><div>Bairro VIP и гарантия объёма заявок<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://assets.zap.com.br/publicidade/termos-e-condicoes-olx-brasil-incorporadoras.pdf#page=3">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>ImmoScout24</b><small>Германия · 2020</small></div><div>Evcon Real Estate и региональная рассылка Sondernewsletter<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.immobilienscout24.de/content/dam/is24/documents/Neubau/Produktseiten/sondernewsletter.pdf#page=2">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>Immobiliare.it</b><small>Италия · Без даты</small></div><div>Географический эксклюзив и email-рассылка<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.immobiliare.it/info/pubblicita/">Источник 1 ↗</a> <a target="_blank" rel="noopener noreferrer" href="https://help-crm.immobiliare.it/it_IT/gestione-degli-annunci/nuove-costruzioni">Источник 2 ↗</a></div></div></div><div class="fieldCase"><div><b>Krisha.kz</b><small>Казахстан · Без даты</small></div><div>Баннеры с настройкой по параметрам поиска<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://special.kolesa.group/reklama/krisha/">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>PropertyPro</b><small>Нигерия · Без даты</small></div><div>Баннеры для девелоперов и сервисов переезда<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://propertypro.ng/blog/checkout-the-smartest-place-to-spend-your-advertising-budget/">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>sahibinden.com</b><small>Турция · Без даты</small></div><div>Нативная реклама с оплатой за клик<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://yardim.sahibinden.com/hc/tr/articles/115004690194-Reklam%C4%B1m-Nerede-ve-Nas%C4%B1l-G%C3%B6sterilir">Источник 1 ↗</a> <a target="_blank" rel="noopener noreferrer" href="https://yardim.sahibinden.com/hc/tr/articles/115004690154-Do%C4%9Fal-Reklam-Nas%C4%B1l-%C3%9Ccretlendirilir">Источник 2 ↗</a></div></div></div><div class="fieldCase"><div><b>SeLoger</b><small>Франция · Без даты</small></div><div>Три формата медийной рекламы в SeLoger Neuf<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://pro.seloger.com/produits/offre-display">Источник ↗</a></div></div></div></details><details class="fieldGroup" name="case-topic"><summary>Карточки и поиск <b>7</b></summary><div class="fieldCase"><div><b>NewHomeSource</b><small>США · 2026</small></div><div>Taylor Morrison и Spotlight Ads<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://zondahome.com/how-taylor-morrison-got-80-more-leads-with-newhomesource-spotlight-ads/">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>realestate.com.au (REA)</b><small>Австралия · 2022–2023</small></div><div>Project Profile · видео и материалы ЖК<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://customer.realestate.com.au/new-homes/project-profile/">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>Zonaprop</b><small>Аргентина · Без даты</small></div><div>Exclusive для девелоперов<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://mediakit.zonaprop.com.ar/">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>Livabl</b><small>Канада · Без даты</small></div><div>Новостройки, пометка проекта и переход на сайт девелопера<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://zondahome.com/listings/livabl/">Источник 1 ↗</a> <a target="_blank" rel="noopener noreferrer" href="https://zondahome.com/listings/advertising/">Источник 2 ↗</a></div></div></div><div class="fieldCase"><div><b>Bayut</b><small>ОАЭ · Без даты</small></div><div>Area Prime Slot для Alarfeen Real Estate<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.bayut.com/agentportal/why-area-specialisation-is-the-fastest-way-to-build-market-dominance/">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>Zillow</b><small>США · Без даты</small></div><div>Promoted Communities среди вторичного жилья<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.zillow.com/new-construction-advertising/training/promoted-communities/">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>Property24</b><small>ЮАР · Без даты</small></div><div>Premium Developments<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.property24.com/products/premium-development">Источник ↗</a></div></div></div></details><details class="fieldGroup" name="case-topic"><summary>Пакеты и цены <b>7</b></summary><div class="fieldCase"><div><b>Rightmove</b><small>Великобритания · 2025–2026</small></div><div>Ascend и выручка на один ЖК<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://plc.rightmove.co.uk/content/uploads/2026/02/Rightmove-RNS-27.02.26.pdf">Источник 1 ↗</a> <a target="_blank" rel="noopener noreferrer" href="https://plc.rightmove.co.uk/content/uploads/2026/07/2026.07.31-Rightmove-final-RNS-H12026-unsigned.pdf#page=9">Источник 2 ↗</a> <a target="_blank" rel="noopener noreferrer" href="https://plc.rightmove.co.uk/content/uploads/2026/07/260731-H1-2026-Presentation-1.pdf#page=12">Источник 3 ↗</a> <a target="_blank" rel="noopener noreferrer" href="https://plc.rightmove.co.uk/content/uploads/2026/03/RIG004-V2-2025-ARA-WEB-READY-260323.pdf#page=26">Источник 4 ↗</a></div></div></div><div class="fieldCase"><div><b>Zoopla</b><small>Великобритания · 2025–2026</small></div><div>Persimmon Homes и трёхлетний контракт<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://business.zoopla.co.uk/persimmon-homes-signs-new-long-term-partnership-with-zoopla">Источник ↗</a> <a href="#media-study-7">Вывод для Циана →</a></div></div></div><div class="fieldCase"><div><b>realestate.com.au (REA)</b><small>Австралия · 2025</small></div><div>Как менялась выручка от застройщиков<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://cdn.rea-group.com/wp-content/uploads/2025/08/06082640/Annual-Report-to-shareholders-2025.pdf#page=25">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>realestate.com.au (REA)</b><small>Австралия · Без даты</small></div><div>Project Accelerator и Brand Accelerator<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://customer.realestate.com.au/new-homes-accelerator-offers/">Источник 1 ↗</a> <a target="_blank" rel="noopener noreferrer" href="https://help.realestate.com.au/hc/en-us/articles/4416639971865-Developer-Native-Display-Campaigns-in-Ignite">Источник 2 ↗</a></div></div></div><div class="fieldCase"><div><b>ImmoScout24</b><small>Германия · Без даты</small></div><div>Lechner Immobilien Development во Франкфурте<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.immobilienscout24.de/lp/kundenerfolgsgeschichten/lechner.html">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>FINN</b><small>Норвегия · Без даты</small></div><div>Nybygg до и после старта продаж<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.finn.no/bedriftskunde/eiendom/nybygg-annonsetyper">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>Property24</b><small>ЮАР · 2026</small></div><div>Брендирование объявлений новостроек по подписке<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.property24.com/products/rate-card">Источник 1 ↗</a> <a target="_blank" rel="noopener noreferrer" href="https://www.property24.com/products/branded-listings">Источник 2 ↗</a></div></div></div></details><details class="fieldGroup" name="case-topic"><summary>Спецпроекты <b>7</b></summary><div class="fieldCase"><div><b>Magicbricks</b><small>Индия · 2015</small></div><div>Great Online Homes Festival<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.magicbricks.com/press-release/gohf2015.html">Источник 1 ↗</a> <a target="_blank" rel="noopener noreferrer" href="https://www.magicbricks.com/press-release/gohf-04aug15.html">Источник 2 ↗</a></div></div></div><div class="fieldCase"><div><b>Rightmove</b><small>Великобритания · 2014</small></div><div>Linden Homes и кампания для инвесторов<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.rightmove.co.uk/news/articles/uncategorized/new-homes-developer-linden-homes-sells-out-their-development-with-an-investor-campaign/">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>Housing.com</b><small>Индия · 2024</small></div><div>Mega Home Utsav<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://housing.com/news/housing-com-unveils-mega-home-utsav-2024-anticipates-over-53-million-reach/">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>idealista</b><small>Испания · Без даты</small></div><div>Спонсорская подборка Masivo patrocinado<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://st3.idealista.com/static/es/pdf/es/advertising/presentacion_comercial.pdf?20261216171137=#page=22">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>99.co</b><small>Сингапур · 2023</small></div><div>The Arden × Mediacorp Brand Studio<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.99.co/singapore/insider/the-arden-customisable-homes-from-an-award-winning-developer/">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>PropertyGuru</b><small>Сингапур, Малайзия, Индонезия · 2020</small></div><div>Asia Virtual Property Expo<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.propertygurugroup.com/newsroom/propertyguru-to-host-asias-largest-multi-country-virtual-property-expo/">Источник 1 ↗</a> <a target="_blank" rel="noopener noreferrer" href="https://www.propertygurugroup.com/newsroom/propertyguru-is-now-the-no-1-property-website-in-malaysia/">Источник 2 ↗</a></div></div></div><div class="fieldCase"><div><b>LIFULL HOME’S</b><small>Япония · 2016</small></div><div>Machi Match<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://lifull.com/news/5452/">Источник ↗</a></div></div></div></details><details class="fieldGroup" name="case-topic"><summary>Внешний охват <b>11</b></summary><div class="fieldCase"><div><b>realestate.com.au (REA)</b><small>Австралия · 2025</small></div><div>Audience Extension · Social Extension Lead Ads<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://customer.realestate.com.au/developer/audience-extension/">Источник ↗</a> <a href="#media-study-6">Вывод для Циана →</a></div></div></div><div class="fieldCase"><div><b>Property Finder</b><small>ОАЭ · Без даты</small></div><div>Кампания для ЖК с внешним ретаргетингом<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://marketing.propertyfinder.ae/leadgeneration">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>Domain</b><small>Австралия · 2025</small></div><div>Social Boost · Simone Azzi<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://agent.domain.com.au/news/social-boost-simone-azzi-success-1348397/">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>Mercado Libre</b><small>Аргентина · Без даты</small></div><div>Mercado Ads для Corredor Los Lagos<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://news.mercadolibre.com/corredor-los-lagos-se-une-a-mercado-ads-argentina">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>Immoweb</b><small>Бельгия · 2025</small></div><div>Social Remarketing Video<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://blog.immoweb.be/fr/business/social-remarketing-video-restez-visible-aupres-des-visiteurs-dimmoweb-sur-facebook-et-instagram/">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>Rightmove</b><small>Великобритания · 2023</small></div><div>Rightmove Audience Extension<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://media.rightmove.co.uk/Rightmove-New-Homes-Products-and-Tools-2023.pdf#page=13">Источник 1 ↗</a> <a target="_blank" rel="noopener noreferrer" href="https://www.rightmove.co.uk/c/display-advertising/">Источник 2 ↗</a></div></div></div><div class="fieldCase"><div><b>ImmoScout24</b><small>Германия · Без даты</small></div><div>Social Media Pakete для новостроек<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.immobilienscout24.de/anbieten/gewerbliche-anbieter/inserieren/produkte-neubau/markenbildung/social-media-pakete.html">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>Trade Me Property</b><small>Новая Зеландия · 2026</small></div><div>Audience Boost<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.trademe.co.nz/c/promo/audience-boost">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>FINN</b><small>Норвегия · Без даты</small></div><div>Blink во внешних медиа<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.finn.no/blink">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>Zillow</b><small>США · 2018–2019</small></div><div>Ryder Homes и Builder Boost + Precision Targeting<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.zillow.com/new-construction-advertising/ryder-homes-boost-increase-traffic-sell-homes/">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>SeLoger</b><small>Франция · 2026</small></div><div>Boost Social Immo<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://pro.seloger.com/article/boost-social-immo-la-nouvelle-offre-pour-rayonner-sur-les-reseaux-sociaux">Источник ↗</a></div></div></div></details><details class="fieldGroup" name="case-topic"><summary>Смежные категории <b>11</b></summary><div class="fieldCase"><div><b>Zillow</b><small>США · 2026</small></div><div>Kohler и аудитории Zillow на Pinterest<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.zillow.com/news/zillow-brings-housing-intent-to-pinterest/">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>Zoopla</b><small>Великобритания · 2025</small></div><div>Vauxhall и поиск жилья с зарядкой для электромобиля<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.media.stellantis.com/uk-en/vauxhall/press/vauxhall-and-zoopla-team-up-to-help-drivers-find-a-new-property-with-ev-charging-access">Источник 1 ↗</a> <a target="_blank" rel="noopener noreferrer" href="https://www.zoopla.co.uk/discover/buying/how-to-find-ev-ready-homes/">Источник 2 ↗</a></div></div></div><div class="fieldCase"><div><b>Hemnet</b><small>Швеция · Без даты</small></div><div>Bankkalkylen для банков<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.hemnetgroup.se/en/about-hemnet/our-products-and-services/">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>Domain</b><small>Австралия · 2025</small></div><div>Tasman Town × Kia<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.domain.com.au/group/media-releases/domain-and-kia-sell-tasman-town-home-in-record-time/">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>realestate.com.au (REA)</b><small>Австралия · 2026</small></div><div>Какая реклама нужна людям при переезде<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.realestate.com.au/rea-group-news/enhancing-the-home-hunt-on-site-ads-help-aussies-save-and-supercharge-their-property-search/">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>OLX Brasil</b><small>Бразилия · 2022</small></div><div>Запуск рекламного направления OLX Ads<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://dicas.olx.com.br/aquinaolx/olx-ads-divisao-de-publicidade-da-olx-e-lancada-no-cannes-lions-2022/">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>Housing.com</b><small>Индия · 2022</small></div><div>Housing Edge × Loom Solar<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://housing.com/news/housing-com-ties-up-with-solartech-startup-loom-solar-to-provide-solar-rooftop-solutions/">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>dubizzle и Bayut</b><small>ОАЭ · 2022</small></div><div>Реклама по интересам аудитории двух площадок<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://business.dubizzle.com/wp-content/uploads/2022/05/dubizzle-Advertising-Media-Pack-2022.pdf#page=10">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>Realtor.com</b><small>США · Без даты</small></div><div>Рекламные сегменты переезжающих и сеть News Corp<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.realtor.com/mediasolutions/">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>99.co</b><small>Сингапур · 2020</small></div><div>FWD Home Insurance<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.99.co/singapore/insider/3-types-people-need-fwd-home-insurance/">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>leboncoin</b><small>Франция · 2024</small></div><div>AuditionSanté и посещения офлайн<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://leboncoinpublicite.fr/optimiser-les-performances-de-ses-campagnes-grace-au-drive-to-store/">Источник ↗</a></div></div></div></details><details class="fieldGroup" name="case-topic"><summary>Сервисы для продаж <b>4</b></summary><div class="fieldCase"><div><b>Beike (KE Holdings)</b><small>Китай · 2025</small></div><div>Ke.com · цифровые показы новостроек<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://ir.ke.com/static-files/1ff4a68f-f802-4116-94eb-4f457f396c98#page=12">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>Bayut</b><small>Саудовская Аравия · 2025</small></div><div>Bayut Studios для строящихся проектов<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.dubizzlegroup.com/bayut-expands-its-proptech-ecosystem-with-bayut-studios-a-custom-built-real-estate-production-platform/">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>Bayut</b><small>Саудовская Аравия · 2025</small></div><div>От рекламы проекта до дистрибуции квартир через агентства<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://cdn.dubizzlegroup.com/documents/b5a6a212-e1d8-4369-845b-c75756459ed9/intention-to-float-en.pdf#page=6">Источник ↗</a></div></div></div><div class="fieldCase"><div><b>PropertyGuru</b><small>Сингапур · 2020</small></div><div>FastKey StoryTeller<div class="fieldUrls"><a target="_blank" rel="noopener noreferrer" href="https://www.propertygurugroup.com/newsroom/propertyguru-fastkey-brings-projects-and-units-to-buyers-doorstep/">Источник ↗</a></div></div></div></details></article></div>
+  </article></div>
  </dialog><section id="special-strategy" aria-labelledby="specialTitle">
  <div class="spMoment" aria-hidden="true">
   <div class="spCover">
@@ -2160,49 +1968,10 @@ main{overflow:clip}
   </div>
   <div class="spDecision">
    <p><b>Как измерю рост</b> Сравню долю первых покупок и общую рекламную выручку на клиента в пилоте и контрольной группе. Перенос денег из баннеров прироста не даёт.</p>
-   <button id="specialInfo" type="button" aria-haspopup="dialog">Как посчитаю прирост <span>＋</span></button>
    <a class="auToNext" href="#audience">Циан.Аудитория <span aria-hidden="true">↓</span></a>
   </div>
  </div>
 </section>
-<dialog id="specialDetail" aria-labelledby="specialDetailTitle">
- <form method="dialog"><button aria-label="Закрыть">×</button></form>
- <div class="spInner">
-  <small>Спецпроекты · План исследования</small>
-  <h3 id="specialDetailTitle">Сколько новой выручки принесли спецпроекты?</h3>
-  <p>Сравню застройщиков, которым предложим пилот, с теми, кто продолжит работать на обычных условиях. Учту все их расходы на рекламу у Циана за один и тот же период.</p>
-  <div class="spRule"><b>Прирост выручки на клиента</b><p>Средняя рекламная выручка на застройщика в пилотной группе минус тот же показатель в контрольной группе.</p></div>
-  <details><summary>Как проверю первые покупки и прирост выручки</summary>
-   <p>По истории договоров отберу застройщиков, которые покупали баннеры, но ещё не оплачивали спецпроекты. Отдельно проверю случаи, где история неполная. Внутри каждого сегмента случайно разделю сопоставимых застройщиков на две группы. В одной предложу пилот с ценой и датой запуска, в другой оставлю обычные условия продаж.</p>
-   <p>За одинаковый период сравню долю первых покупок в обеих группах. Для каждой группы разделю выручку Циана от всех рекламных продуктов этих клиентов на число застройщиков в группе, включая тех, кто отказался. Разница между пилотом и контролем покажет оценку дополнительной выручки на клиента.</p>
-   <p>Отдельно проверю, вытеснил ли проект оплаченные размещения других клиентов. Если общий бюджет перешёл из баннеров в спецпроект, роста рекламной выручки нет.</p>
-  </details>
-  <details><summary>Как оценю повторные продажи действующим клиентам</summary>
-   <p>Для каждого периода возьму застройщиков, которые уже купили спецпроект и у которых прошёл полный цикл продления. Сравню долю тех, кто оплатил следующий заказ, и выручку от этих заказов. Первую покупку повторно не учитываю.</p>
-   <p>Для одной и той же группы клиентов сравню выручку от спецпроектов с прошлым периодом. Учту и тех, кто перестал покупать. Так будет видно, компенсировали ли новые заказы потери от уходов.</p>
-  </details>
-  <details><summary>Где уже объединяли застройщиков?</summary>
-   <p><a href="https://www.propertygurugroup.com/newsroom/propertyguru-to-host-asias-largest-multi-country-virtual-property-expo/" target="_blank" rel="noopener noreferrer">PropertyGuru ↗</a> анонсировал виртуальную выставку нескольких девелоперов. <a href="https://www.magicbricks.com/press-release/gohf2015.html" target="_blank" rel="noopener noreferrer">Magicbricks ↗</a> собрал предложения разных застройщиков в рамках онлайн-фестиваля. Общий районный гид — гипотеза для Циана. Готовность платить за участие проверю до разработки.</p>
-  </details>
-  <details><summary>Как посчитаю экономику проекта</summary>
-   <p>Годовую выручку разложу на число платящих клиентов, среднее число оплаченных проектов на клиента и средний чек после скидок. Медиапакет внутри договора учту один раз.</p>
-   <p>Из выручки проекта вычту стоимость производства, работы команды и сопровождения. Сравню полученную сумму с тем, сколько принесли бы те же рекламные места при обычной продаже. Разделю разницу на рабочие дни команды.</p>
-  </details>
-  <details><summary>Что проверю с продажами и рекламодателями</summary>
-   <p>Для каждого запроса зафиксирую задачу, цену, этап отказа и причину. На интервью попрошу разобрать последнюю реальную закупку, альтернативы и результат. Готовность платить подтвержу предложением с ценой и датой запуска.</p>
-   <p>Сравню долю оплаченных предложений, число повторных заказов и годовой бюджет клиента. Проверю, увеличили ли повторные заказы общий бюджет рекламодателя на Циане.</p>
-  </details>
-  <details><summary>Что можно повторить с прибылью</summary>
-   <p>Сопоставлю спрос, возможности команды и доступные рекламные места. Для каждого типа проектов замерю трудозатраты дизайна, разработки, согласований и запуска. Проверю, где заканчивается ресурс команды, а где уже заняты рекламные места или действует эксклюзивный договор.</p>
-   <p>Если резерв есть, предложу следующему клиенту тот же механизм с новым содержанием. Сравню время запуска, затраты, результат для рекламодателя и готовность оплатить следующий проект.</p>
-  </details>
-  <details><summary>Какие проекты Циана возьму для разбора</summary>
-   <p><a href="https://www.cian.ru/stati-kejs-kompanii-suvarstroit-kak-spetsproekt-na-tsian-povyshaet-uznavaemost-zastrojschika-322823/" target="_blank" rel="noopener noreferrer">«Суварстроит» ↗</a> — баннеры и карта. Проверю, как менялась узнаваемость бренда и какую роль играли разные места размещения.</p>
-   <p><a href="https://vc.ru/marketing/254237-kak-my-v-specproekty-hodili-i-chto-iz-etogo-vyshlo" target="_blank" rel="noopener noreferrer">LEGENDA ↗</a> — лендинг и переходы из разделов площадки. Выясню, какие части запуска можно повторить для другого клиента.</p>
-   <p>В открытых материалах нет полной экономики этих сделок. Для вывода потребуются договоры, данные о размещениях и затратах команды.</p>
-  </details>
- </div>
-</dialog>
 
 <dialog id="spProofDetail" aria-labelledby="spProofTitle">
  <form method="dialog"><button aria-label="Закрыть">×</button></form>
@@ -2262,7 +2031,7 @@ main{overflow:clip}
     <a href="#audience-b2b"><small>03</small><div><h3>Проверить спрос на отдельный B2B-продукт</h3><p>Дать агентствам возможность выбирать сегменты Циана в привычном рекламном кабинете.</p></div><i>↓</i></a>
    </div>
   </div>
-  <div class="auFoot"><p><b>Рост выручки</b> Больше платящих клиентов, больше кампаний на клиента и выше средний чек.</p><button type="button" class="auMore" aria-haspopup="dialog" data-au-note="today">Что уже есть у Циана <span aria-hidden="true">＋</span></button></div>
+  <div class="auFoot"><p><b>Рост выручки</b> Больше платящих клиентов, больше кампаний на клиента и выше средний чек.</p></div>
  </div>
 </section>
 <section id="audience-growth" class="auScene" aria-labelledby="auReachTitle">
@@ -2293,7 +2062,7 @@ main{overflow:clip}
     <p id="auReachText" aria-live="polite">В прирост входят только те, кто увидел рекламу во внешней сети и не видел её на Циане.</p>
    </div>
   </div>
-  <div class="auFoot"><p><b>Условие продолжения</b> Клиент получил больше встреч по приемлемой цене и увеличил бюджет на Циане.</p><button type="button" class="auMore" aria-haspopup="dialog" data-au-note="lift">Как устроен тест <span aria-hidden="true">＋</span></button><a href="#audience-sectors" class="auDown">Новые клиенты <span aria-hidden="true">↓</span></a></div>
+  <div class="auFoot"><p><b>Условие продолжения</b> Клиент получил больше встреч по приемлемой цене и увеличил бюджет на Циане.</p><a href="#audience-sectors" class="auDown">Новые клиенты <span aria-hidden="true">↓</span></a></div>
  </div>
 </section>
 <section id="audience-sectors" class="auScene" aria-labelledby="auSectorTitle">
@@ -2320,7 +2089,7 @@ main{overflow:clip}
     <circle cx="123" cy="29" r="23" fill="#57e4ce"/><path d="m112 28 8 8 14-15" stroke="#07386b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
     </svg><small>03 &nbsp; Результат для клиента</small><h3 id="auMetric">Стоимость заказа</h3><p id="auOutcome">Сколько стоит получить договор на ремонт или заказ мебели? Сравним с обычной рекламой партнёра.</p></div>
   </div>
-  <div class="auFoot"><p><b>Когда расширять продажи</b> Хватает аудитории, клиент получает лучший результат, чем в обычной кампании, и оплачивает следующий запуск.</p><button type="button" class="auMore" aria-haspopup="dialog" data-au-note="demand">Как выбрать отрасль <span aria-hidden="true">＋</span></button><a href="#audience-b2b" class="auDown">Партнёры <span aria-hidden="true">↓</span></a></div>
+  <div class="auFoot"><p><b>Когда расширять продажи</b> Хватает аудитории, клиент получает лучший результат, чем в обычной кампании, и оплачивает следующий запуск.</p><a href="#audience-b2b" class="auDown">Партнёры <span aria-hidden="true">↓</span></a></div>
  </div>
 </section>
 <section id="audience-b2b" class="auScene" aria-labelledby="auPartnerTitle">
@@ -2347,7 +2116,7 @@ main{overflow:clip}
     <div class="auFine">Пример возможной интеграции. Состав сегментов и условия нужно согласовать.</div>
    </div>
   </div>
-  <div class="auFoot"><p><b>До разработки</b> Провести кампании вручную. Интеграция имеет смысл, если агентства возвращаются с бюджетами нескольких брендов.</p><button type="button" class="auMore" aria-haspopup="dialog" data-au-note="partner">Когда инвестировать <span aria-hidden="true">＋</span></button><a href="#first-90-days" class="auDown">План на 90 дней <span aria-hidden="true">↓</span></a></div>
+  <div class="auFoot"><p><b>До разработки</b> Провести кампании вручную. Интеграция имеет смысл, если агентства возвращаются с бюджетами нескольких брендов.</p><a href="#first-90-days" class="auDown">План на 90 дней <span aria-hidden="true">↓</span></a></div>
  </div>
 </section>
 <section id="first-90-days" class="auScene" aria-labelledby="roadTitle">
@@ -2375,7 +2144,7 @@ main{overflow:clip}
     <div class="roadResult"><b>К 90-му дню</b>Первые результаты и решение, какие продукты предложить большему числу клиентов.</div>
    </li>
   </ol>
-  <div class="auFoot"><p><b>Критерий выбора</b> Начну с инициатив, которые дадут наибольший прирост выручки за отведённое время с учётом ресурсов команды.</p><button type="button" class="auMore" aria-haspopup="dialog" data-au-note="plan">Как выберу тесты <span aria-hidden="true">＋</span></button><a href="#growth-plan" class="auDown">Вклад в ×2 <span aria-hidden="true">↓</span></a></div>
+  <div class="auFoot"><p><b>Критерий выбора</b> Начну с инициатив, которые дадут наибольший прирост выручки за отведённое время с учётом ресурсов команды.</p><a href="#growth-plan" class="auDown">Вклад в ×2 <span aria-hidden="true">↓</span></a></div>
  </div>
 </section>
 <section id="growth-plan" class="auScene" aria-labelledby="auEndTitle">
@@ -2393,7 +2162,6 @@ main{overflow:clip}
      <div class="revMeasure" aria-hidden="true" style="--baseRatio:89.4416%"><i></i></div>
     </div>
     <p>Условный горизонт — два года. Для всего рекламного бизнеса пересчитаю разрыв по внутренним данным Циана.</p>
-    <button class="auPlain" type="button" data-au-note="gap" aria-haspopup="dialog">Откуда цифры ↗</button>
    </div>
    <div class="revEquation">
     <h3>Что даст прирост сверх базы?</h3>
@@ -2406,80 +2174,9 @@ main{overflow:clip}
     </dl>
    </div>
   </div>
-  <div class="auFoot"><p id="revConclusion" aria-live="polite"><b>Условие удвоения</b> Суммарный прирост должен покрыть разницу между базой и целью. Для вывода нужны оценки по продуктам.</p><button type="button" class="auMore" aria-haspopup="dialog" data-au-note="math">Рассчитать вклад в ×2 <span aria-hidden="true">＋</span></button><a class="auDown" href="#first-90-days">К плану <span aria-hidden="true">↑</span></a></div>
+  <div class="auFoot"><p id="revConclusion"><b>Условие удвоения</b> Суммарный прирост должен покрыть разницу между базой и целью. Для вывода нужны оценки по продуктам.</p><a class="auDown" href="#first-90-days">К плану <span aria-hidden="true">↑</span></a></div>
  </div>
 </section>
-<dialog id="auDetails" aria-labelledby="auModalTitle">
- <form method="dialog"><button type="submit" aria-label="Закрыть">×</button></form>
- <div class="auSheet">
-  <small>Циан &nbsp;/&nbsp; Обоснование решения</small>
-  <h3 id="auModalTitle"></h3>
-  <div data-au-page="today" data-title="Что уже есть и где искать рост">
-   <h4>Существующий продукт</h4>
-   <p>Ещё в 2021 году застройщики могли выбирать географию, тип жилья и цену в кабинете Циана. Рекламу показывали на внешних ресурсах, застройщик платил за переход. <a class="auRef" href="https://www.cian.ru/novosti-tsianauditorija-novyj-reklamnyj-produkt-dlja-zastrojschikov-321093/" target="_blank" rel="noopener noreferrer">Анонс Циана ↗</a> <a class="auRef" href="https://promo.cian.site/display_advertising" target="_blank" rel="noopener noreferrer">Описание продукта ↗</a></p>
-   <h4>С чего начать</h4>
-   <p>Посчитаю по городам, сколько застройщиков могут запустить кампанию, сколько оплатили первую и сколько вернулись. Отдельно проверю размер заказа, выполнение бюджета и причины отказов. Изучу результаты уже проведённых экспериментов.</p>
-   <p>Если мало клиентов имеют доступ, проверю спрос в новом городе. Если пробуют, но не возвращаются, начну с качества обращений и доказательства дополнительного результата. Если остаётся неизрасходованный бюджет, проверю доступный охват и стоимость закупки.</p>
-   <h4>Выручка за период</h4>
-   <p>Платящие клиенты × среднее число оплаченных кампаний × средняя выручка на кампанию. При оплате за клики сверю её с числом оплаченных кликов и фактической ценой за клик. Бюджет одной кампании учитываю один раз, даже если её запустило агентство.</p>
-  </div>
-  <div data-au-page="lift" data-title="Как отделить эффект Циана от эффекта дополнительного бюджета">
-   <p>Начну с застройщиков, у которых есть квартиры в продаже и данные о состоявшихся встречах. Заранее согласую период, допустимую стоимость встречи и минимальный полезный эффект.</p>
-   <h4>1. Добавляет ли внешняя реклама встречи?</h4>
-   <p>Случайно разделю доступных пользователей. Внутреннюю рекламу оставлю одинаковой. Только тестовой группе добавлю внешние показы. Сравню долю людей, дошедших до встречи по любому каналу. Повторные визиты одного человека исключу.</p>
-   <p>Стоимость дополнительной встречи — дополнительные расходы, делённые на прирост числа встреч с поправкой на размер групп. Если прирост неотличим от нуля, эффективность не подтверждена.</p>
-   <h4>2. Зачем покупать через Циан?</h4>
-   <p>Отдельно сравню сегменты Циана с обычной рекламой клиента в той же сети при равных бюджетах, сроках и материалах. Разведу аудитории теста и контроля. Если разделить пользователей нельзя, проверю сопоставимые регионы и обозначу ограничение сравнения.</p>
-   <h4>3. Когда масштабировать?</h4>
-   <p>У клиента приемлемая стоимость встречи. У Циана выросла рекламная выручка по клиенту, после затрат на закупку и сопровождение остаётся положительный вклад. Результат повторяется на других ЖК.</p>
-   <details><summary>Как использовать свободные места внутри Циана</summary><p>Проверю, совпадает ли нужная аудитория с непроданными показами. В отдельном пилоте сравню единый пакет с обычной закупкой. Внешней рекламой доберу недостающий охват. Учту повторы, вытеснение оплаченных размещений и влияние на обращения по объявлениям.</p></details>
-   <details><summary>Если много обращений низкого качества</summary><p>У австралийской <a class="auRef" href="https://customer.realestate.com.au/developer/audience-extension/" target="_blank" rel="noopener noreferrer">REA ↗</a> новые формы в соцсетях снизили стоимость заявки на 33% по сравнению с предыдущей версией форм, по внутренним данным за март–июль 2025 года. Для Циана проверю встроенную заявку с подтверждением номера, если этот вариант ещё не проверяли. Решение приму по стоимости состоявшейся встречи.</p></details>
-  </div>
-  <div data-au-page="demand" data-title="Как выбрать первую отрасль для расширения">
-   <h4>Интервью и отбор клиентов</h4>
-   <p>Узнаю, как рекламодатель сейчас привлекает клиента, сколько стоит результат и что помешало прошлой закупке на Циане. Проверю, какие отрасли уже работают с сервисом, доступны ли подходящие сегменты и разрешён ли выбранный сценарий размещения.</p>
-   <h4>Первые два предложения</h4>
-   <p>Банку предложу кампанию для тех, кто выбирает жильё. В категории «Ремонт и мебель» проверю две задачи отдельно. Для ремонтной компании посчитаю стоимость заключённого договора, для мебельной сети — оплаченного заказа. До запуска уточню доступный охват, сроки измерения результата и возможность сверить целевые действия. Первым запущу пилот там, где есть эти данные и согласованный бюджет.</p>
-   <h4>Проверка платного спроса</h4>
-   <p>Проведу кампанию силами команды без разработки отдельного кабинета. Сравню с обычной закупкой рекламодателя на том же бюджете. Буду учитывать состоявшиеся действия и исключать дубли. Если цикл сделки длинный, дождусь фактических выдач или заказов.</p>
-   <p>Успех — повторная оплата без субсидии, прирост рекламной выручки по клиенту и положительный вклад после затрат на трафик. Если результат не лучше привычной закупки, выясню причину до расширения продаж.</p>
-  </div>
-  <div data-au-page="partner" data-title="Когда оправдан отдельный B2B-продукт">
-   <h4>Сначала проверить регулярную покупку</h4>
-   <p>Предложу агентствам кампании для нескольких брендов. Поначалу подбор сегментов и отчёты можно вести вручную. Зафиксирую повторные заказы, затраты на сопровождение и какие операции чаще всего приходится повторять.</p>
-   <h4>Выбрать способ продажи</h4>
-   <p>Если тормозит ручное управление несколькими клиентами, проверю общий кабинет агентства. Если агентства хотят закупать охват в своей рекламной сети, проверю интеграцию с одной платформой. Сначала согласую условия сотрудничества, допустимость использования сегментов и требования к приватности. Передачу списков пользователей в модель не закладываю.</p>
-   <h4>За что получит деньги Циан</h4>
-   <p>Для интеграции возможна плата за тысячу показов с выбранным сегментом или доля расходов партнёра. В выручке Циана считаю только его вознаграждение. Сравню его с расходами на интеграцию и сопровождение, учту потери от замены прямых кампаний.</p>
-   <p>Если агентства не возвращаются с новыми бюджетами, продолжу развивать текущий сервис и отложу интеграцию. Если спрос устойчив, начну с одного партнёра и одного сегмента.</p>
-   <p><a class="auRef" href="https://www.zillow.com/news/zillow-brings-housing-intent-to-pinterest/" target="_blank" rel="noopener noreferrer">Первоисточник Zillow ↗</a> Сравнение охвата относится к пилоту Kohler и кампаниям Pinterest Performance+ по интересам и ключевым словам. Результат не переношу на Циан.</p>
-  </div>
-  <div data-au-page="plan" data-title="Как выберу тесты на ближайшие 30 дней">
-   <h4>К 15-му дню — первый бэклог</h4>
-   <p>За первые две недели сравню выручку, число платящих клиентов, частоту покупок и средний чек по каждому продукту. Разберу с командой прошлые запуски и причины потери сделок. В интервью уточню, за какой результат клиент готов платить.</p>
-   <p>На 15-й день разделю задачи на исправления, быстрые эксперименты и долгие проверки. Для каждой укажу ожидаемую прибавку к выручке, надёжность оценки, затраты команды и срок до измеримого результата.</p>
-   <h4>Дни 16–45 — какие ответы можно получить за месяц?</h4>
-   <p><b>Медийная реклама.</b> Если трафика для сравнения достаточно, проверю новый формат на том же месте. Сравню выручку на тысячу доступных показов и прослежу, чтобы обращения по объявлениям не просели.</p>
-   <p><b>Спецпроекты.</b> Предложу проверенный формат похожим рекламодателям, которые его ещё не покупали. За месяц проверю готовность оплатить пилот. После запуска сверю весь рекламный бюджет клиента с базовым сценарием.</p>
-   <p><b>Циан.Аудитория.</b> Сравню встречи с застройщиком у тестовой и контрольной групп. Для ремонта и мебели проверю готовность партнёра оплатить кампанию. Если цикл сделки длиннее месяца, дождусь договоров и оплаченных заказов.</p>
-   <h4>Дни 46–90 — что запускаем?</h4>
-   <p>В первую очередь запущу инициативы, которые прошли порог успеха и дают наибольший ожидаемый прирост общей рекламной выручки при доступных ресурсах. Оставлю контрольную группу там, где это возможно. Если данных пока мало, продлю проверку.</p>
-   <p>К 90-му дню покажу результаты запусков, ограничения и список клиентов для следующего этапа. Для длинных сделок отдельно укажу срок, когда появятся данные об оплате.</p>
-  </div>
-  <div data-au-page="math" data-title="Сколько останется до удвоения?">
-   <p>Здесь можно примерить оценки к условному разрыву в 416 млн ₽. Введите годовой прирост к базе в миллионах рублей. Для снижения выручки используйте отрицательное число.</p>
-   <div class="auCalc">
-    <label>Медийная реклама<input type="number" step="any" inputmode="decimal" id="auMedia" placeholder="млн ₽"></label>
-    <label>Спецпроекты<input type="number" step="any" inputmode="decimal" id="auSpecial" placeholder="млн ₽"></label>
-    <label>Циан.Аудитория<input type="number" step="any" inputmode="decimal" id="auExtension" placeholder="млн ₽"></label>
-    <label>Перенос бюджета и дубли<input type="number" min="0" step="any" inputmode="decimal" id="auOverlap" placeholder="млн ₽"></label>
-   </div>
-   <div class="auBalance" data-gap="416" aria-live="polite"><b id="auCalcSum">Разрыв по сценарию — 416 млн ₽</b><p id="auCalcState">Введите годовой прирост сверх базы по каждому продукту. Если переноса нет, укажите 0.</p></div>
-   <button id="auClear" type="button">Очистить расчёт</button>
-   <details><summary>Что входит в расчёт</summary><p>Для каждого продукта беру годовую выручку с инициативами и вычитаю выручку по текущему плану. Для медийной рекламы использую фактическую выручку на тысячу оплаченных показов. Для кампаний через партнёров учитываю только вознаграждение Циана. Для расчёта потенциала использую число доступных клиентов, долю покупателей, частоту и средний чек. Учитываю сроки запуска и доступную ёмкость. Перенос и дубли вычитаю только в том случае, если они ещё не учтены в цифрах по продуктам.</p></details>
-  </div>
- </div>
-</dialog>
 </main><script>
 const get=k=>document.getElementById(k),panels=[...document.querySelectorAll('main>section')],choice=null;
 const startAt=panels.map(el=>el.offsetTop);
@@ -2557,7 +2254,7 @@ const mediaLink=ambition.querySelector('.mediaLink'),dock=get('auditTitle'),flyi
 const outgoingQuestion=ambition.querySelector('.growthFoot>span');
 const auditSteps=[
  ['.eyebrow',.67,.88],['.whyAudit',.28,.6],['.auditTop',.36,.68],
- ['.auditKpis',.41,.74],['.auditTable',.45,.76],['#auditInfo',.51,.78],['.auditTalk>div:first-child',.46,.75],['.auditTalk>div:nth-child(2)',.51,.82],['.auditTalk>div:nth-child(3)',.56,.88],['.auditLast',.64,.94]
+ ['.auditKpis',.41,.74],['.auditTable',.45,.76],['.auditTalk>div:first-child',.46,.75],['.auditTalk>div:nth-child(2)',.51,.82],['.auditTalk>div:nth-child(3)',.56,.88],['.auditLast',.64,.94]
 ].map(([sel,s,e])=>[auditPanel.querySelector(sel),s,e]);
 const titleTint=(to,q)=>'rgb('+[87,228,206].map((c,i)=>Math.round(between(c,to[i],q))).join(',')+')';
 let phoneMediaPose=null;
@@ -2623,7 +2320,7 @@ function showMedia(t,ideas,still){
  });
 }
 
-const lab=get('mediaLab'),labRoute=/^#media-(?:(demo|test|study)-([1-8])|(overview))$/,labBody=lab.querySelector('.labContents'),
+const lab=get('mediaLab'),labRoute=/^#media-(demo|study)-([1-58])$/,labBody=lab.querySelector('.labContents'),
  labViews=[...lab.querySelectorAll('[data-view]')],labPicker=[...lab.querySelectorAll('[data-idea]')],
  labSamples=[...lab.querySelectorAll('[data-sample]')],labViewport=lab.querySelector('.resultViewport'),
  labUnits=[...lab.querySelectorAll('.labUnit')],slotButtons=[...lab.querySelectorAll('.slotButtons button')];
@@ -2736,7 +2433,7 @@ labSamples.forEach(b=>b.onclick=()=>viewSample(b.dataset.sample));
 function openLab(hash,write){
  const match=labRoute.exec(hash);
  if(!match)return;
- const overview=!!match[3],idx=overview?0:+match[2]-1,view=overview?'overview':idx===6?'study':match[1];
+ const idx=Number(match[2])-1,view=match[1];
  if(!lab.open||idx!==chosenAd){
   whichSample='b';firstUnit=0;selectSlot('');
   labViewport.scrollTop=0;
@@ -2751,18 +2448,9 @@ function openLab(hash,write){
  chosenAd=idx;
  activeLabView=view;
  lab.dataset.view=view;
- labViews.forEach(a=>{a.hash='media-'+a.dataset.view+'-'+(idx+1);a.setAttribute('aria-current',a.dataset.view===view?'page':'false')});
+ labViews.forEach(a=>{a.setAttribute('href','#media-'+a.dataset.view+'-'+(idx+1));a.setAttribute('aria-current',a.dataset.view===view?'page':'false')});
  labPicker.forEach(b=>b.setAttribute('aria-pressed',String(idx===Number(b.dataset.idea))));
  lab.querySelectorAll('[data-measured]').forEach(x=>x.hidden=Number(x.dataset.measured)!==idx);
- get('crossSell').hidden=idx!==6;
- get('labOverview').hidden=!overview;
- if(overview)lab.querySelectorAll('.fieldGroup[open]').forEach(x=>x.open=false);
- get('outsideLinks').hidden=idx!==5;
- labViews.forEach(a=>a.hidden=idx===6&&a.dataset.view!=='study');
- labViews[0].textContent=idx===5?'Макет формы':'Макет выдачи';
- get('labName').textContent=overview?'Обзор 56 кейсов':idx===5?'Циан.Аудитория':idx===6?'Продления':'Медийная реклама';
- if(idx===5)get('partnerFeed').scrollTop=0;
- lab.querySelectorAll('.labTest').forEach(el=>el.hidden=view!=='test'||el.id!=='experiment'+idx);
  get('labDemo').hidden=view!=='demo';get('labEvidence').hidden=view!=='study';
  viewSample(whichSample);
  if(!lab.open){showRisk();lab.showModal();get('closeLab').focus({preventScroll:true})}
@@ -2917,7 +2605,6 @@ function showSpecial(amount,still,stableHeight=0){
   element.style.opacity=fade; element.style.transform='translate3d(0,'+(1-fade)*19+'px,0)';
  });
 }
-get('specialDetail').addEventListener('close',()=>get('specialDetail').querySelectorAll('details[open]').forEach(d=>d.open=false));
 
 get('spProofDetail').addEventListener('close',()=>get('spProofDetail').querySelectorAll('details[open]').forEach(d=>d.open=false));
 
@@ -2997,32 +2684,6 @@ auChoice('data-sector',key=>{
  get('auMiniArt').firstElementChild.setAttribute('d',data[6]);
 });
 auChoice('data-partner',key=>{get('auSuggest').textContent=key==='finish'?'Ремонтная компания предлагает рассчитать смету по площади квартиры.':'Мебельная сеть предлагает подобрать мебель под планировку квартиры.'});
-const auModal=get('auDetails'),auPages=[...auModal.querySelectorAll('[data-au-page]')];
-for(const trigger of document.querySelectorAll('[data-au-note]'))trigger.addEventListener('click',()=>{
- const key=trigger.dataset.auNote;
- if(key==='gap'){get('gapMethod').showModal();get('gapMethod').scrollTop=0;return}
- for(const pg of auPages){pg.hidden=pg.dataset.auPage!==key;if(!pg.hidden)get('auModalTitle').textContent=pg.dataset.title}
- auModal.showModal();auModal.scrollTop=0;
-});
-auModal.addEventListener('click',e=>{if(e.target===auModal)auModal.close()});
-auModal.addEventListener('close',()=>auModal.querySelectorAll('details[open]').forEach(x=>x.open=false));
-const auInputs=[...auModal.querySelectorAll('input')],auGap=Number(auModal.querySelector('[data-gap]').dataset.gap);
-const revConclusion=get('revConclusion'),revDefault=revConclusion.innerHTML;
-function calcAu(){
- const num=x=>x.toLocaleString('ru-RU',{maximumFractionDigits:2})+' млн ₽';
- const sum=get('auCalcSum'),state=get('auCalcState');
- if(auInputs.some(inp=>!inp.validity.valid||!Number.isFinite(inp.valueAsNumber))){
-  revConclusion.innerHTML=revDefault;
-  sum.textContent='Разрыв по сценарию — '+num(auGap);
-  state.textContent='Введите все четыре суммы. Перенос бюджета должен быть неотрицательным. Если переноса нет, укажите 0.';return
- }
- const [a,b,c,o]=auInputs.map(x=>x.valueAsNumber),total=a+b+c-o,left=Math.round((auGap-total)*100)/100;
- sum.textContent='Прирост сверх базы — '+num(total);
- state.textContent=left>0?'До цели в этом сценарии остаётся '+num(left)+'.':left<0?'Условная цель превышена на '+num(-left)+'.':'При этих допущениях сумма равна разрыву до цели.';
- const label=document.createElement('b');label.textContent='Ваш сценарий';
- revConclusion.replaceChildren(label,'Прирост за год — '+num(total)+'. '+state.textContent);
-}
-auInputs.forEach(el=>el.addEventListener('input',calcAu));get('auClear').onclick=()=>{auInputs.forEach(el=>el.value='');calcAu()};
 
 // On phones the browser toolbar can change innerHeight while the page is moving.
 // Use the first section (100svh) as the distance unit. Let native scrolling move
@@ -3177,12 +2838,10 @@ addEventListener('keydown',e=>{
  if(e.key==='Escape'&&document.activeElement?.closest('.riskTip'))document.activeElement.closest('.riskItem').querySelector('button').focus();
  if(['Escape','ArrowLeft','ArrowRight'].includes(e.key))showRisk();
 });
-for(const [trigger,id] of [['explain','method'],['gapInfo','gapMethod'],['auditInfo','auditDetail'],['specialInfo','specialDetail'],['spProof','spProofDetail']]){
- const modal=get(id);
- get(trigger).onclick=()=>{showRisk();modal.showModal();modal.scrollTop=0};
- modal.onclick=e=>{if(e.target===modal)modal.close()};
-}
-function indexFor(hash){if(labRoute.test(hash))return panels.indexOf(mediaSlide);return Math.max(0,panels.findIndex(el=>el.id===hash.replace(/^#(track-)?/,'')))}
+const priorityDialog=get('spProofDetail');
+get('spProof').onclick=()=>{showRisk();priorityDialog.showModal();priorityDialog.scrollTop=0};
+priorityDialog.onclick=e=>{if(e.target===priorityDialog)priorityDialog.close()};
+function indexFor(hash){if(labRoute.test(hash)||/^#media-(overview|test-[1-8])$/.test(hash))return panels.indexOf(mediaSlide);return Math.max(0,panels.findIndex(el=>el.id===hash.replace(/^#(track-)?/,'')))}
 addEventListener('keydown',e=>{if(e.metaKey||e.altKey||e.ctrlKey||document.querySelector('dialog[open]'))return;if(e.key==='ArrowRight'&&current<panels.length-1)jump(current+1);if(e.key==='ArrowLeft'&&current>0)jump(current-1)});
 addEventListener('click',e=>{let a=e.target.closest('a[href^="#"]');if(!a||e.defaultPrevented||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
  e.preventDefault();if(labRoute.test(a.hash)){openLab(a.hash,true);return}jump(indexFor(a.hash))});
